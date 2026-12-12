@@ -1,15 +1,117 @@
 {
-  "generated_at": "2026-12-12T00:11:42.880544+00:00",
+  "generated_at": "2026-12-12T22:56:16.940793+00:00",
   "topic_summaries": {
-    "El Niño: Scale, Impacts and Outlook": "• BBC and Daily Mail emphasise the event's record-breaking intensity and climate change links, with Daily Mail quantifying warming's role (\"6 times more likely\") while BBC focuses on scientific uncertainty and new questions raised\n• The Guardian and The Independent highlight varied real-world impacts — from US east coast warmth (The Guardian) to humanitarian crises in Somalia (The Independent) — showing broader geographic and human-interest framing\n• The Independent shows notable uncertainty about the event's historic ranking, with headlines both calling it \"record-breaking\" and questioning whether it's \"strongest on record,\" reflecting the split among meteorologists noted in their own reporting",
-    "UK Climate Policy and Green Pledges Under Pressure": "• The Guardian leads coverage of climate risk and policy failure — highlighting the UK's worst-ever harvest, warnings from climate advisers about weakening pledges, and record global emissions; BBC echoes concern via Scotland's preparedness gap\n• GB News consistently frames green policy as a burden — covering energy bill delays, a potential \"latte levy,\" and solar farm opposition, while also platforming a contrarian study suggesting warming has saved lives\n• Channel 4 News focuses on government accountability over Rosebank, while Wales' dropped green power target (BBC) and farmer funding cuts (The Guardian) point to mounting pressure on delivery of climate commitments",
-    "2027 Record Heat Forecast and Global Temperature Milestones": "• BBC and The Guardian lead with scientist alarm (\"truly shocked\", \"truly alarming\"), emphasising the unprecedented scale of the forecast margin; GB News and Channel 4 focus on the \"virtually certain\" framing\n• Daily Mail buries the climate story beneath unrelated celebrity and crime content, suggesting lower editorial priority\n• The Independent's coverage is inaccessible due to paywalled source text, though headlines indicate focus on El Niño's role in driving the 2027 forecast",
-    "California Coastal Crisis and US Climate Events": "• The Guardian dominates coverage, framing California's coastal crisis through multiple lenses: immediate physical danger to residents (Pacifica flooding), scientific warnings (Kelvin waves, El Niño), ecological disruption (rare sea creatures), and political conflict (Trump suspending coastal commission funding)\n\n• GB News shifts focus entirely away from California, covering a UK-Argentina Falklands oil drilling dispute with no climate framing\n\n• The Guardian alone draws a political dimension into the environmental story, linking the Trump administration's funding suspension to broader tensions over offshore drilling and SpaceX — connecting climate governance to federal-state conflict",
-    "Electric Vehicles and Clean Energy Transition": "• The Independent and i paper focus on EV consumer practicalities — used car value and home charging grant barriers respectively — while The Guardian takes a broader policy and systemic lens on electrification failures\n\n• Evening Standard frames the EV congestion charge discount rollback as a financial problem for TfL, whereas The Guardian's Nils Pratley uses Rosebank as a springboard to argue Labour is neglecting EV transition policy\n\n• The Guardian's international coverage highlights electrification gaps in Australia and pollution from Musk's datacenter, contrasting with the UK outlets' domestically focused EV stories; GB News's article is largely unreadable due to navigation/template content overwhelming the source text",
-    "Nuclear Energy: Mini Reactors and Clean Power Debate": "• Evening Standard frames mini nuclear (SMRs) as a potential UK solution to rising energy bills, emphasising Britain's lag behind the US and Rolls-Royce's commercial bet\n• Daily Mail focuses on a separate nuclear fusion milestone, highlighting a world record plasma achievement as a step toward \"limitless clean energy\" — a more optimistic, breakthrough-oriented angle\n• Evening Standard duplicates its SMR story across two timestamps, suggesting strong editorial emphasis on the cost-of-living dimension of the nuclear debate",
-    "River Thames Sewage and Flood Protection Failures": "• BBC and GB News both cover the Thames super sewer story but BBC leads with scientific doubt (\"cast doubt on clean-up claims\") while GB News frames it as straightforward contamination persistence\n• The Guardian focuses on broader systemic failures — government inaction on flood protection and nature-based solutions like rainforest restoration — rather than the specific Thames sewage issue\n• GB News source text is largely navigation/menu content, offering little substantive editorial framing beyond the headline"
+    "Global Carbon Emissions and Fossil Fuel Industry": "• The Guardian dominates coverage, framing fossil fuel emissions as a systemic crisis — highlighting record-high global carbon output, corporate regulatory evasion (SpaceXSI, Chevron), and political failures (Australia, Trump administration)\n\n• GB News focuses narrowly on geopolitical and economic dimensions of oil drilling, framing the Falklands dispute as a sovereignty issue rather than an environmental concern\n\n• Daily Mail and Metro engage with climate only tangentially — linking it to consumer prices (chocolate) and AI risk respectively — avoiding direct coverage of fossil fuel industry accountability",
+    "Super El Niño: Intensity, Impacts and Outlook": "• BBC frames the event through a scientific lens, questioning what it reveals about climate change; Daily Mail emphasises record-breaking severity and quotes scientists \"running out of superlatives\"\n• The Guardian focuses on tangible, place-based impacts — coastal erosion in California, unusual marine life, unseasonable warmth on the US east coast — while The Independent highlights humanitarian consequences, particularly in Somalia\n• Daily Mail and The Independent both note scientific disagreement over whether this is the strongest El Niño on record, but frame it differently: Daily Mail leads with climate change causation, The Independent foregrounds the meteorological debate",
+    "UK Climate Policy, Targets and Government Preparedness": "• BBC and The Guardian lead on climate preparedness warnings, with BBC focusing on Scotland's wildfire risk and the CCC's stark findings, while The Guardian emphasises the UK climate adviser's fear that ministers may weaken pledges\n\n• GB News frames climate-related policy through a sceptical or cost-focused lens — highlighting energy bill rises, opposing the \"latte levy\" as a Net Zero imposition, and platforming resistance to solar farm development\n\n• Channel 4 News and The i both highlight government evasiveness, with Channel 4 pressing the Energy Security Minister on Rosebank amid alarming climate figures, and The i mocking ministers' broader failure to prepare the public for multiple crises",
+    "Nuclear Energy: Fusion Breakthroughs and Mini Reactors": "• Daily Mail leads with optimism, framing the Chinese fusion reactor record as a step toward \"limitless clean energy\"; no UK outlet matches this upbeat tone\n• Evening Standard focuses on UK competitiveness and consumer costs, framing small modular reactors through the lens of rising energy bills and Britain \"lagging behind\" the US\n• The i and Metro both cover the UKAEA cybersecurity breach, but The i emphasises operational disruption and uncertainty around the cause, while Metro stresses institutional context and the NCSC response",
+    "2027 Record Heat and Global Temperature Milestones": "• BBC and The Guardian lead with scientists' alarm, emphasising the unprecedented scale of the 1.7°C forecast; Channel 4 and GB News focus on the \"virtually certain\" record-breaking framing\n• Daily Mail buries the November 2°C milestone beneath unrelated crime and celebrity stories, suggesting low editorial priority for the climate story\n• GB News uniquely counters the dominant narrative by also running a Bjorn Lomborg-sourced story framing warming as life-saving, contrasting sharply with other outlets' alarm-focused coverage",
+    "UK Rivers, Flooding and Extreme Weather Damage": "• BBC and GB News both cover Thames sewage contamination, but BBC leads with scientific doubt over the super sewer's claims while GB News frames it around the ongoing presence of bacteria despite the £4.6bn investment\n• The Guardian dominates policy and environmental framing — covering harvest failures, flood protection shortcomings, and rainforest restoration as interconnected climate risks, with an emphasis on government failure and systemic solutions\n• BBC's remaining coverage skews local and nature-focused (curlew recovery, fish deaths), offering a more fragmented, incident-level view compared to The Guardian's broader structural critique",
+    "Electric Vehicles and Clean Transport": "• The Independent and The Guardian frame EVs positively — highlighting consumer savings, awards, and policy urgency — while the Evening Standard and The i focus on infrastructure failures and unintended financial consequences\n• The i exposes a specific policy dysfunction (£500 grants reaching only 82 people); Evening Standard highlights TfL's £181m budget shortfall from EV congestion charge changes\n• GB News and The Guardian (Australian battery piece) contribute little relevant UK EV content — one due to navigation clutter, the other covering an unrelated jurisdiction"
   },
   "articles": [
+    {
+      "title": "UK’s nuclear agency latest to be hit by cybersecurity breach",
+      "url": "https://metro.co.uk/2026/12/12/uks-nuclear-agency-latest-hit-cybersecurity-breach-29847419/",
+      "source": "Metro",
+      "date": "12 Dec 2026",
+      "pub_date_iso": "2026-12-12T15:48:39+00:00",
+      "raw_rss": "",
+      "raw_content": "The UK Atomic Energy Authority (UKAEA) plant at Dounreay, near Caithness (Picture: PA)\n\n\n\nThe UK’s nuclear agency has become the latest Government body to be hit by a cybersecurity incident.\n\nThe UK Atomic Energy Authority (UKAEA), which oversees the research and delivery of fusion energy, said it had suspended some operations after the breach was discovered earlier this week.\n\nThe Government body, which is sponsored by the Department for Energy Security and Net Zero, leads the UK’s development of nuclear fusion – a technology that combines two light atomic nuclei to form a single heavier one, releasing large-scale amounts of energy.\n\nThe National Cyber Security Centre (NCSC), part of GCHQ, said: ‘We are working with the UK Atomic Energy Authority and partners in response to a cyber incident.’\n\nIt comes after a string of cyber issues hit other Government bodies and companies both in the UK and globally in recent weeks.\n\n\t\t\n\t\t\t\n\t\t\t\tSign up for all of the latest stories\t\t\t\n\t\t\t\n\t\t\t\t\nStart your day informed with Metro's News Updates newsletter or get Breaking News alerts the moment it happens. \n\n\n\t\t\t\n\t\t\n\t\t\n\n\nThe data of around 575,000 passengers was compromised after budget airlines Jet2, Ryanair and Wizz Air reported on Friday they had been targeted by cybersecurity breaches.\n\nEarlier this week, the Government began urgently investigating after images supposedly showing passport details of high-profile figures including the Duke and Duchess of Sussex were shared online.\n\nThe ima",
+      "raw_meta": "",
+      "jina_text": "The Government body, which is sponsored by the Department for Energy Security and Net Zero, leads the UK’s development of nuclear fusion – a technology that combines two light atomic nuclei to form a single heavier one, releasing large-scale amounts of energy. \nThe National Cyber Security Centre (NCSC), part of GCHQ, said: ‘We are working with the UK Atomic Energy Authority and partners in response to a cyber incident.’ \n\n \nIt comes after a string of cyber issues hit other Government bodies and companies both in the UK and globally in recent weeks. \n \n Sign up for all of the latest stories  \n \nStart your day informed with Metro's News Updates newsletter or get Breaking News alerts the moment it happens.  \n    \nThe data of around 575,000 passengers was compromised after budget airlines Jet2, Ryanair and Wizz Air reported on Friday they had been targeted by cybersecurity breaches. \n\n \nEarlier this week, the Government began urgently investigating after images supposedly showing passport details of high-profile figures including the Duke and Duchess of Sussex were shared online. \nThe images were unverified but included the redacted passports of Harry and Meghan, the Duke of Edinburgh and former prime ministers Boris Johnson and Sir Tony Blair, among other world leaders and public figures including Microsoft co-founder Bill Gates and OpenAI boss Sam Altman. \nLate last month, the Department for Work and Pensions was struck by hackers, forcing it to take services, including universal credit and personal independence payment portals, offline temporarily. \n \n  Trending Now   \n \n \n \n  \n   \n \n Man, 24, arrested after stranger 'tries to snatch girl, 3, from her mum' on London street  \n \n    UK   9 hours ago By Brooke Davies      \n Ferris wheel collapses during ride and falls onto screaming crowds below  \n Heartbreaking final phone call from influencer found buried in UK park  \n Girl, 14, rescued after neighbours saw rapist drag her screaming into his home    \nLate last month, the Department for Work and Pensions was struck by hackers, forcing it to take services, including universal credit and personal independence payment portals, offline temporarily. \nThree major UK airports were hit by a ‘cyber security incident’ in which the data of about 8.7 million customers was accessed, Manchester Airport Group (Mag) said in August. \nThe company, which operates Manchester Airport, London Stansted and East Midlands Airport, said ‘at no point has passenger safety or aviation security been compromised’ during the incident. \nOther companies that have reported data breaches have included fashion giants H&M and Asos, Healthcare technology firm Craneware, Jaguar Land Rover, supermarkets Co-op, Tesco Whoosh and M&S, and luxury retailer Harrods. \nGet in touch with our news team by emailing us at webnews@metro.co.uk. \nFor more stories like this, check our news page. \nMORE: Wizz Air, Jet 2 and Premier Inn hacked with hundreds of thousands of customers’ details stolen \n\n \nMORE:",
+      "source_used": "full article (Jina) + full RSS content",
+      "raw_summary": "The UK Atomic Energy Authority (UKAEA) plant at Dounreay, near Caithness (Picture: PA)\n\n\n\nThe UK’s nuclear agency has become the latest Government body to be hit by a cybersecurity incident.\n\nThe UK Atomic Energy Authority (UKAEA), which oversees the research and delivery of fusion energy, said it had suspended some operations after the breach was discovered earlier this week.\n\nThe Government body, which is sponsored by the Department for Energy Security and Net Zero, leads the UK’s development of nuclear fusion – a technology that combines two light atomic nuclei to form a single heavier one, releasing large-scale amounts of energy.\n\nThe National Cyber Security Centre (NCSC), part of GCHQ, said: ‘We are working with the UK Atomic Energy Authority and partners in response to a cyber incident.’\n\nIt comes after a string of cyber issues hit other Government bodies and companies both in the UK and globally in recent weeks.\n\n\t\t\n\t\t\t\n\t\t\t\tSign up for all of the latest stories\t\t\t\n\t\t\t\n\t\t\t\t\nStart your day informed with Metro's News Updates newsletter or get Breaking News alerts the moment it happens. \n\n\n\t\t\t\n\t\t\n\t\t\n\n\nThe data of around 575,000 passengers was compromised after budget airlines Jet2, Ryanair and Wizz Air reported on Friday they had been targeted by cybersecurity breaches.\n\nEarlier this week, the Government began urgently investigating after images supposedly showing passport details of high-profile figures including the Duke and Duchess of Sussex were shared online.\n\nThe ima",
+      "summary": "The UK Atomic Energy Authority (UKAEA), a government body responsible for leading the UK's nuclear fusion development and sponsored by the Department for Energy Security and Net Zero, has been hit by a cybersecurity breach. The National Cyber Security Centre (NCSC), part of GCHQ, confirmed it is working with the UKAEA and partners in response to the incident. The breach is part of a recent wave of cyberattacks affecting UK government bodies and companies, including the Department for Work and Pensions, budget airlines Jet2, Ryanair and Wizz Air, and an incident involving leaked passport images of high-profile figures.",
+      "topic": "Nuclear Energy: Fusion Breakthroughs and Mini Reactors",
+      "low_confidence": false,
+      "summary_version": 1
+    },
+    {
+      "title": "Investigation after hundreds of fish found dead",
+      "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "12 Dec 2026",
+      "pub_date_iso": "2026-12-12T15:02:22+00:00",
+      "raw_rss": "The Environment Agency says there has been recent third party repair work to the watercourse.",
+      "raw_content": "",
+      "raw_meta": "The Environment Agency says there has been recent third party repair work to the watercourse.",
+      "jina_text": "The agency said it was called after dead fish were found at Kingsteignton Leat, a tributary of the River Teign, near Newton Abbot on Wednesday evening. \nIt said six officers attended the site on Thursday and identified 514 dead fish, including 433 sticklebacks, five bullheads and 76 fish whose species have not yet been identified.\nIt said an investigation was under way, adding it had identified recent third party repair works to the watercourse which involved alteration of the flows. \n\nEnvironment Agency\nFurther inquiries will be carried out to determine whether enforcement action is necessary\n\n\n\n\n\n\n\nMore news stories for Devon\n\n\n\n\n\nListen to the latest news for Devon\nA spokesperson said it had taken action to restore flows. \n\"We have also recovered and secured the dead fish as evidence,\" the spokesperson said.\n\n\n\n\n\nAdvertisement\n\n\n\n\n\n\n\n\n\n\n\n\n\"We are working with Devon County Council, as the flood risk management authority for this watercourse, to establish the permissions and conditions associated with the third party works.\"\nIt said further environmental assessments and inquiries would help determine whether enforcement action was necessary.\nFollow BBC Devon on X, Facebook and Instagram. Send your story ideas to spotlight@bbc.co.uk.\nMore on this story\n\n\n\n\n\n\nAbout 90 fish killed after pollution in river\n\n\n\n\n\nAgricultural pollution kills 10,000 fish\nRelated internet links\n\n\n\n\n\n\nEnvironment Agency\n\n\n\n\nDevon\nEnvironment Agency\nEnvironment\nKingsteignton\nNewton Abbot",
+      "source_used": "full article (Jina) + RSS excerpt",
+      "raw_summary": "The Environment Agency says there has been recent third party repair work to the watercourse.",
+      "summary": "Hundreds of fish have been found dead at Kingsteignton Leat, a tributary of the River Teign near Newton Abbot, prompting an Environment Agency investigation. Officers attending the site identified 514 dead fish, including sticklebacks, bullheads, and unidentified species, and noted recent third-party repair works to the watercourse that altered water flows. The agency has restored flows, recovered the dead fish as evidence, and is working with Devon County Council to determine whether enforcement action is necessary.",
+      "topic": "UK Rivers, Flooding and Extreme Weather Damage",
+      "low_confidence": false,
+      "summary_version": 1
+    },
+    {
+      "title": "Cyber breach at UK nuclear agency raises fears for critical infrastructure",
+      "url": "https://inews.co.uk/news/uks-nuclear-agency-cyber-incident-what-know-4976282",
+      "source": "The i",
+      "date": "12 Dec 2026",
+      "pub_date_iso": "2026-12-12T13:39:39+00:00",
+      "raw_rss": "UK's Atomic Energy Authority forced to suspend some operations after a breach on Wednesday",
+      "raw_content": "The UK’s Atomic Energy Authority (UKAEA) has been forced to suspend operations after a cyber incident.\n\n\n\nThe body, which leads the UK’s efforts in the global race to achieve nuclear fusion, was affected on Wednesday, with staff warned they may not be able to continue “productive or operationally critical work”.\n\n\n\nThe crisis was ongoing on Friday night and expected to continue into next week. It is not yet clear what has caused the incident or whether it was a deliberate attack.\n\n\n\nWhat is the nuclear agency?\n\n\n\nThe UKAEA works on developing “fusion as a new source of clean energy for generations to come.” It is not involved in the development of nuclear weapons.\n\n\n\nIt works on plasma and tritium science, robotics, materials testing and development and has around 2,600 employees across sites in Culham, West Burton, Cumbria, and South Yorkshire. \n\n\n\nCurrently nuclear fission dominates nuclear power production across the world, but the UK and others have been pursuing fusion as a potentially more efficient and safer alternative.\n\n\n\nA fusion research machine at the UKAEA’s Culham Campus near Abingdon in Oxfordshire (Photo: Toby Melville/Reuters)\n\n\n\nA UKAEA spokesperson said the incident had been contained and that it was working closely with the National Cyber Security Centre (NCSC) and external experts to respond.\n\n\n\n“The incident is contained. Recovery work is under way as part of a carefully managed, phased return to normal operations,” they said.\n\n\n\nIn response to suggestio",
+      "raw_meta": "UK&#039;s Atomic Energy Authority forced to suspend some operations after a breach on Wednesday",
+      "jina_text": "The body, which leads the UK’s efforts in the global race to achieve nuclear fusion, was affected on Wednesday, with staff warned they may not be able to continue “productive or operationally critical work”. \nThe crisis was ongoing on Friday night and expected to continue into next week. It is not yet clear what has caused the incident or whether it was a deliberate attack.\n\n\n\n \nWhat is the nuclear agency? \nThe UKAEA works on developing “fusion as a new source of clean energy for generations to come.” It is not involved in the development of nuclear weapons. \nIt works on plasma and tritium science, robotics, materials testing and development and has around 2,600 employees across sites in Culham, West Burton, Cumbria, and South Yorkshire.  \nCurrently nuclear fission dominates nuclear power production across the world, but the UK and others have been pursuing fusion as a potentially more efficient and safer alternative. \n\nA fusion research machine at the UKAEA’s Culham Campus near Abingdon in Oxfordshire (Photo: Toby Melville/Reuters) \nA UKAEA spokesperson said the incident had been contained and that it was working closely with the National Cyber Security Centre (NCSC) and external experts to respond.\n\n\n\n \n“The incident is contained. Recovery work is under way as part of a carefully managed, phased return to normal operations,” they said. \nIn response to suggestions that all work had been cancelled, they added: “Organisational needs will vary across UKAEA, so staff are directed to stay in regular contact with line managers about their working arrangements.” \nWhat we know so far about the breach \nA memo circulated to staff on Wednesday read: “Due to a cyber incident that occurred Wednesday, [the authority] has blocked Microsoft 365 services. All staff will be unable to access these services at this time. \n“Our cyber security and crisis management teams are investigating the incident and working to resolve it as soon as possible.” \nIt added that external meetings at Culham should be cancelled, urging “vigilence is extremely important. Please exercise caution.” \nLeaked documents shared with the Financial Times indicated that the breach was ongoing on Friday night, with staff briefed that disruption would continue into next week. \nThe NCSC, the GCHQ branch that investigates cyber threats to critical national infrastructure, is examining this latest breach.\n\n\n\n \nA NCSC spokesperson said: “We are working with the UK Atomic Energy Authority and partners in response to a cyber incident.” \nJake Moore, global cyber security adviser at security firm Eset, said the breach highlights “just how vulnerable even some of our most sensitive organisations can be and just how immediately powerful AI has become in spotting weaknesses that were previously uncovered”. \nHe added: “We are witnessing in real time just how quickly the cyber threat landscape is changing and how rapidly we need to improve our patching procedures.  \n“AI is giving cybercriminals the ability to ",
+      "source_used": "full article (Jina) + full RSS content + RSS excerpt + page description",
+      "raw_summary": "The UK’s Atomic Energy Authority (UKAEA) has been forced to suspend operations after a cyber incident.\n\n\n\nThe body, which leads the UK’s efforts in the global race to achieve nuclear fusion, was affected on Wednesday, with staff warned they may not be able to continue “productive or operationally critical work”.\n\n\n\nThe crisis was ongoing on Friday night and expected to continue into next week. It is not yet clear what has caused the incident or whether it was a deliberate attack.\n\n\n\nWhat is the nuclear agency?\n\n\n\nThe UKAEA works on developing “fusion as a new source of clean energy for generations to come.” It is not involved in the development of nuclear weapons.\n\n\n\nIt works on plasma and tritium science, robotics, materials testing and development and has around 2,600 employees across sites in Culham, West Burton, Cumbria, and South Yorkshire. \n\n\n\nCurrently nuclear fission dominates nuclear power production across the world, but the UK and others have been pursuing fusion as a potentially more efficient and safer alternative.\n\n\n\nA fusion research machine at the UKAEA’s Culham Campus near Abingdon in Oxfordshire (Photo: Toby Melville/Reuters)\n\n\n\nA UKAEA spokesperson said the incident had been contained and that it was working closely with the National Cyber Security Centre (NCSC) and external experts to respond.\n\n\n\n“The incident is contained. Recovery work is under way as part of a carefully managed, phased return to normal operations,” they said.\n\n\n\nIn response to suggestio",
+      "summary": "The UK Atomic Energy Authority (UKAEA), which leads the UK's nuclear fusion research efforts, suffered a cyber incident on Wednesday that forced it to block Microsoft 365 services and suspend some operations. Staff were warned they may be unable to continue productive or critical work, with the crisis expected to extend into the following week. The UKAEA stated the incident has been contained and that it is working with the National Cyber Security Centre and external experts to manage a phased recovery, though the cause and whether it was a deliberate attack remain unclear.",
+      "topic": "Nuclear Energy: Fusion Breakthroughs and Mini Reactors",
+      "low_confidence": false,
+      "summary_version": 1
+    },
+    {
+      "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+      "source": "The Guardian",
+      "date": "12 Dec 2026",
+      "pub_date_iso": "2026-12-12T09:00:31+00:00",
+      "raw_rss": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want women to be weak, to be scared to speak up” in an online video.Women have told of rape threats, sexual comments, physical assaults and other, lower levels of daily abuse when they campaign on the climate crisis. Continue reading...",
+      "raw_content": "",
+      "raw_meta": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’",
+      "jina_text": "Greta Thunberg, seen at the recent Cop31 in Turkey, said she had received physical, sexual and verbal abuse in person and online on a daily basis since she was a child. Photograph: Murad Sezer/Reuters\nView image in fullscreen\nGreta Thunberg, seen at the recent Cop31 in Turkey, said she had received physical, sexual and verbal abuse in person and online on a daily basis since she was a child. Photograph: Murad Sezer/Reuters\n\n\nFemale climate activists confirm rise in abuse as Thunberg denounces misogyny\n\n\nWomen attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’\n\n\n\n\nWomen involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want women to be weak, to be scared to speak up” in an online video.\nWomen have told of rape threats, sexual comments, physical assaults and other, lower levels of daily abuse when they campaign on the climate crisis.\n\n“Rape threats were one of the most common hate comments I received, as well as disgustingly sexual messages sent to me online, and also regularly in letters when I was in prison,” said Phoebe Plummer, who was jailed in 2024 after throwing soup at Van Gogh’s glass-covered Sunflowers painting in the National Gallery in 2022. “I often felt that being young and female was used as a justification for patronising me in the media and in the courtroom, and in turn discrediting what I had to say about the climate crisis and our government’s inaction.”\n\n\nThunberg, the Swedish climate activist, has sparked a global debate on the issue by releasing a video on Instagram this week revealing the “physical, sexual and verbal assaults” she has received in person and online “on a daily basis, since I was a child”. She said this experience was shared by large numbers of female activists, who were “actively choosing not to raise their voice” as a result. “It really breaks my heart, and this chilling effect is also an enormous democratic problem,” she said.\nMany women have come forward to tell the Guardian of their experiences of misogyny, particularly online but also on protests, at public meetings and in professional arenas when they have spoken out about the climate crisis.\n“What Greta describes is not unusual – I’ve experienced it, and I’ve watched it happen to some of the most capable women I know,” said Rose Patterson, of Animal Rising, speaking from the court where she had been on trial over a protest at the Grand National in 2023. “The outcome is always the same: talented women decide it isn’t worth putting themselves forward. Every time that happens, we lose someone we needed to make the world a better place.”\nAlthough misogynistic reactions to women as climate spokespeople are not new, women said they had escalated and intensified in the past few years.\n“A lot of the trolling seems to come from bot farms, assisted by AI, funded by f",
+      "source_used": "full article (Jina) + RSS excerpt + page description",
+      "raw_summary": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want women to be weak, to be scared to speak up” in an online video.Women have told of rape threats, sexual comments, physical assaults and other, lower levels of daily abuse when they campaign on the climate crisis. Continue reading...",
+      "summary": "Greta Thunberg has sparked a global debate after releasing an Instagram video revealing the physical, sexual, and verbal abuse she has experienced daily since childhood, calling out 'fascistic and patriarchal societies' that want women to be afraid to speak up. Other female climate activists have confirmed a rise in such abuse, with campaigners reporting rape threats, sexual messages, physical assaults, and daily harassment. Activist Phoebe Plummer, jailed in 2024 for a protest action, said rape threats were among the most common hate comments she received, and that being young and female was used to discredit her views on the climate crisis.",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
+      "low_confidence": false,
+      "summary_version": 1
+    },
+    {
+      "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
+      "url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
+      "source": "The Guardian",
+      "date": "12 Dec 2026",
+      "pub_date_iso": "2026-12-12T08:45:39+00:00",
+      "raw_rss": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalistsDonate to the charity appeal hereThe Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money for our climate emergency appeal.Fancy a chat about Westminster politics with John Crace or the state of the nation with Polly Toynbee? Editing the Guardian and the future of the media with Katharine Viner? The legacy of Donald Trump with Jonathan Freedland? Movies with Catherine Shoard, or football with Jonathan Liew? Continue reading...",
+      "raw_content": "",
+      "raw_meta": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists",
+      "jina_text": "The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money for our climate emergency appeal.\nFancy a chat about Westminster politics with John Crace or the state of the nation with Polly Toynbee? Editing the Guardian and the future of the media with Katharine Viner? The legacy of Donald Trump with Jonathan Freedland? Movies with Catherine Shoard, or football with Jonathan Liew?\n\nReaders who call to make a credit card donation will get a chance to discuss the issues of the day with some of our best-known journalists. The phone lines will be open between 10am and 6pm, and the number to call is 020 3353 4368.\nOther journalists on the roster include Luke Harding, Amelia Gentleman, Simon Hattenstone, Sirin Kale, Hugh Muir, Merope Mills, Dan Sabbagh, Henry Dyer, Jason Okundaye, Andrew Sparrow, Harry Davies and Annie Kelly.\n\n\n\n\n\n\n\nThe climate crisis is devastating lives across the world. Help us make a difference\n\nRead more\nThis year’s appeal has partnered with three charities: Care International UK, the Global Greengrants Fund UK and the Gumbi Education Fund.\nIt raised more than £130,000 in the first week and runs in to the new year.\nDonations will fund emergency responses to climate-related disasters across the globe, such as the Nepal floods, and longer-term projects that help local communities recover after extreme weather events and build resilience for the future.\nIntroducing the appeal earlier this month, Viner wrote: “Terrifying glacial collapse in Nepal. Famine stalking villages across the central band of Africa. Fire ravaging the Amazon rainforests. Floods destroying coastlines and mountain valleys, from Bangladesh to the South Pacific. Lives lost, livelihoods ruined, nature spoiled. These warnings could not be clearer.\n“Our 2026 appeal aims to help the people most in need, whether that is providing a swift emergency response in the form of food, shelter and medicine, supporting volunteer firefighters in tropical rainforests, or helping farmers develop drought-resistant agriculture.”\nDonations can also be made online here.\n\n\n\n\n\n\n\n\nYear-end fundraiser\n\n\n\n$0 of $2,000,000 goal\nA moment full of possibility – and risk\nWe hope you appreciated this article. Before you close this tab, can we ask you to spare 37 seconds to sustain the Guardian’s fearless journalism in the decisive year ahead?\nIn the last two years alone, Donald Trump has eroded many of the pillars of US democracy – slashing funds for universities, undermining science, shutting down arts institutions, and attacking the free press as an “enemy of the American people” and “a threat to our national security”. While he and his allies have enriched themselves and spread lies, federal forces have harassed and imprisoned innocent people and violated the constitutional rights of many Americans.\nNow, in a sweeping change election, the American people have spoken: Donald Trump, Pete Hegseth, RFK Jr, Elon Musk and th",
+      "source_used": "full article (Jina) + RSS excerpt + page description",
+      "raw_summary": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalistsDonate to the charity appeal hereThe Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money for our climate emergency appeal.Fancy a chat about Westminster politics with John Crace or the state of the nation with Polly Toynbee? Editing the Guardian and the future of the media with Katharine Viner? The legacy of Donald Trump with Jonathan Freedland? Movies with Catherine Shoard, or football with Jonathan Liew? Continue reading...",
+      "summary": "The Guardian is hosting its annual charity telethon on Saturday, with well-known journalists including John Crace, Polly Toynbee, and Katharine Viner available to speak with readers who call in to make a credit card donation. The phone lines are open from 10am to 6pm on 020 3353 4368. This year's appeal supports three charities — Care International UK, the Global Greengrants Fund UK, and the Gumbi Education Fund — funding emergency responses to climate-related disasters and longer-term community resilience projects, having already raised more than £130,000 in its first week.",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
+      "low_confidence": false,
+      "summary_version": 1
+    },
+    {
+      "title": "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
+      "url": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
+      "source": "The Guardian",
+      "date": "12 Dec 2026",
+      "pub_date_iso": "2026-12-12T07:00:29+00:00",
+      "raw_rss": "A volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest • Donate to the 2026 Guardian charity appeal here“This is no longer just a climate emergency, now it’s a climate war,” says the Amazonian firefighter Daniel Gutierrez Govino after more than two months on the smoke-choked frontline.He and other volunteers in the forest fire brigade are battling a giant blaze, stretching across 3 miles (5km) of the Alter de Chão environmental protection area in the Brazilian state of Pará. Continue reading...",
+      "raw_content": "",
+      "raw_meta": "A volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest",
+      "jina_text": "The Amazonian forest fire brigade’s core group comprises 21 volunteers who work alongside government firefighters and rangers to defend an area of 1.2m hectares. Photograph: Brigada de Alter\nView image in fullscreen\nThe Amazonian forest fire brigade’s core group comprises 21 volunteers who work alongside government firefighters and rangers to defend an area of 1.2m hectares. Photograph: Brigada de Alter\n\n\n‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet\n\n\nA volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest \n Donate to the 2026 Guardian charity appeal here\n\n\n\n\n“This is no longer just a climate emergency, now it’s a climate war,” says the Amazonian firefighter Daniel Gutierrez Govino after more than two months on the smoke-choked frontline.\nHe and other volunteers in the forest fire brigade are battling a giant blaze, stretching across 3 miles (5km) of the Alter de Chão environmental protection area in the Brazilian state of Pará.\n\nWith shovels, hoes, machetes and chainsaws they open up control areas free of vegetation to prevent the spread of the flames, or attack the fire head-on with swatters and leaf blowers.\n\n\nView image in fullscreen\nDaniel Govino, João Romano and Elder Stéfanno prepare for a day of battling fires. Photograph: Derson Oliveira/Brigada de Alter\nThe prevention of carbon dioxide emissions does not get any more direct or dangerous. As well as the risks of being surrounded and burned, there are threats from falling trees, panicked snakes and toxic fumes. The haze from the fires was so intense recently that the nearby city of Santarém had to declare a health emergency.\n\n\nYet, despite these dangers, the volunteer firefighting movement – which will be supported by the Global Greengrants Fund, a recipient of this year’s Guardian charity appeal – is growing throughout the Amazon as Indigenous and riverine communities defend their rainforest territories against the rising threat of drought and fire.\nThat would have been unimaginable 50 years ago. “It’s crazy. The humid forest should not be burning,” says Erika Berenguer, a forest expert at Oxford University and Lancaster University and author of a book on how to deal with rainforest fires.\n\n\nView image in fullscreen\nA firefighter in the Amazon forest. Photograph: Brigada de Alter\n\n\nThe change has been brought by humans, both on the ground, where land grabbers open up areas for agriculture, and at a global level, where the burning of oil, gas and coal has warmed the planet. The cumulative effects – prolonged dry seasons, reduced rainfall and low river levels – have been supercharged by this year’s record-breaking El Niño.\nThis is by far the worst year in terms of the number of fire hotspots and the smoke, says Govino. “We’ve dealt with smoke before, but it never lasted this long – partly because, in the past, we’d get some rain. But this year, we haven’t had any rain",
+      "source_used": "full article (Jina) + RSS excerpt + page description",
+      "raw_summary": "A volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest • Donate to the 2026 Guardian charity appeal here“This is no longer just a climate emergency, now it’s a climate war,” says the Amazonian firefighter Daniel Gutierrez Govino after more than two months on the smoke-choked frontline.He and other volunteers in the forest fire brigade are battling a giant blaze, stretching across 3 miles (5km) of the Alter de Chão environmental protection area in the Brazilian state of Pará. Continue reading...",
+      "summary": "A volunteer forest fire brigade is growing throughout the Amazon, with Indigenous and riverine communities working alongside government firefighters to defend the rainforest against devastating blazes. The core group in the Alter de Chão environmental protection area in Brazil's Pará state comprises 21 volunteers who use basic tools such as shovels, machetes, and leaf blowers to combat fires across an area of 1.2 million hectares. The movement faces serious dangers including falling trees, toxic fumes, and the risk of being surrounded by flames, with smoke so severe that the nearby city of Santarém recently declared a health emergency.",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
+      "low_confidence": false,
+      "summary_version": 1
+    },
     {
       "title": "Britain draws up ‘robust’ retaliation plan against Argentina over Falklands oil row",
       "url": "https://www.gbnews.com/news/britain-retaliation-plan-argentina-falklands-oil-row",
@@ -23,7 +125,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "Britain is said to be drawing up a \"robust\" retaliation plan against Argentina amid an escalating row over oil drilling off the Falkland Islands.Ministers are said to be drafting legislation to counter Argentine President Javier Milei’s threat of steep sanctions on firms tied to the Sea Lion oil field, The Telegraph reports. Under measures being weighed up, British firms could be barred from complying with Argentine sanctions and authorities may be given the green light to seize Buenos Aires' state assets in the UK to offset the financial losses.Last month, the Argentine President was dealt a humiliating blow after a UN court struck down his bid to halt the Sea Lion project.The International Tribunal for the Law of the Sea ruled against the country's challenge, as Mr Milei continues to cla",
       "summary": "Britain is reportedly drawing up a 'robust' retaliation plan against Argentina following a dispute over oil drilling near the Falkland Islands. Argentina was left humiliated after a UN court rejected their attempt to block drilling off the coast of the British territory.",
-      "topic": "California Coastal Crisis and US Climate Events",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -40,7 +142,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "Exotic fish, turtles and cephalopods are the visible signs of a warming ocean ecosystem that adapting in ways both fascinating and worryingMatt Wilbur has known for months that this El Niño would be different. The recurring weather pattern always brings warmer temperatures to the Pacific Ocean around San Diego, where he dives. But he didn’t expect the water to get this hot.On recent dives, he’s consistently logged temperatures of 21C (70F) well past 30ft of depth – about 15 degrees warmer than he typically sees in December. Continue reading...",
       "summary": "An unusually powerful El Niño, combined with an 18-month marine heatwave, is bringing unprecedented numbers of rare and exotic sea creatures to the California coast, including fish, turtles, and cephalopods typically found in warmer southern waters. Volunteer divers working with the Reef Environmental Education Foundation have already documented 16 species never before recorded in California waters, surpassing the 14 new species seen during the previous prolonged warm water period from 2014 to 2018. Divers like Matt Wilbur are recording water temperatures far above normal, describing conditions as transformative and noting the changes are both fascinating and cause for concern.",
-      "topic": "California Coastal Crisis and US Climate Events",
+      "topic": "Super El Niño: Intensity, Impacts and Outlook",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -57,7 +159,7 @@
       "source_used": "full article (Jina) + full RSS content + RSS excerpt",
       "raw_summary": "How many different disasters does the Government want us to prepare for? Fresh from telling us to stock up on tinned goods and wind-up radios in case of a war or extreme weather event, ministers are now suggesting that we should also keep some cash in case their bank is taken offline by an AI cyber attack.\n\n\n\nThe Chancellor, John Healey, made the comments after Hargreaves Lansdown was hit by a cyber attack, with hackers managing to seize some customers’ dates of birth, national insurance numbers and account balances. He said the case of the investment platform was “a good indication that for all of us individually, there are steps we can take to secure our own devices, make our systems less susceptible to being hacked, and we should all follow that advice”. He added that “keeping cash is always a good idea, in my view, because it’s part and parcel of keeping many of our small businesses going”.\n\n\n\nHealey is also leading a “war game” with financial services in the new year where banks will be able to test their defences against an AI attack in a simulated scenario. But the warnings on the developing capabilities of AI are coming so fast that the Government is struggling to keep up, not just in terms of its policies to deal with attacks and other problems, but also in the way that it communicates with the public.\n\n\n\nIt was only last week that AI minister Kanishka Narayan suggested that people should also set up a second bank account, giving them access to money if their bank wa",
       "summary": "The UK Government is facing criticism for inconsistent messaging on how the public should prepare for AI-related cyber attacks on financial institutions. While Chancellor John Healey suggested keeping cash as a precaution, AI minister Kanishka Narayan separately advised setting up a second bank account, only for Downing Street to distance itself from those comments on the same day. The lack of a clear official government line has left ministers appearing to improvise their own emergency guidance, raising questions about the Government's readiness to communicate coherently on emerging AI threats.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -74,7 +176,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "The impact of the extreme weather could continue well into 2027, with an 80 per cent chance of lasting until May",
       "summary": "Climate experts warn that El Niño could disrupt peak travel seasons by worsening heatwaves and storms, with the phenomenon expected to persist with near-100 per cent certainty through March 2027 and an 80 per cent chance of lasting until May. The weather event is likely to strain water resources in South Asia and the Pacific, while also triggering wildfires and marine heatwaves. These conditions may force travellers to alter their itineraries or choose alternative destinations.",
-      "topic": "El Niño: Scale, Impacts and Outlook",
+      "topic": "Super El Niño: Intensity, Impacts and Outlook",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -91,7 +193,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollutionElon Musk’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study.Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful air pollutants that contribute to the formation of smog and acid rain, across the US. Continue reading...",
       "summary": "Elon Musk's SpaceXSI Colossus 2 datacenter in Memphis, Tennessee — believed to be the largest operational datacenter in the US by power capacity — is being powered by a fleet of natural gas turbines in nearby Southaven, Mississippi, that are producing a plume of nitrogen oxide pollution large enough to be detected from space. A study published in the Proceedings of the National Academy of Sciences, using NASA satellite data, found that once the turbines began operating in 2025, a pollution plume formed above the site and spread into residential communities, Memphis neighbourhoods, and schools across the state border. SpaceXSI has been able to sidestep air quality regulations by classifying the gas turbines as 'mobile sources' of pollution.",
-      "topic": "Electric Vehicles and Clean Energy Transition",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -108,7 +210,7 @@
       "source_used": "RSS excerpt",
       "raw_summary": "The HH70 reactor, built by the private company Energy Singularity, has set a new world record for the longest time spent generating a steady loop of plasma.",
       "summary": "A nuclear fusion reactor called the HH70, built by private company Energy Singularity, has set a new world record by maintaining a steady loop of plasma for three hours. The achievement has been described as a breakthrough in nuclear fusion, often referred to as 'artificial sun' technology. The milestone is seen as a step toward eventually achieving limitless clean energy.",
-      "topic": "Nuclear Energy: Mini Reactors and Clean Power Debate",
+      "topic": "Nuclear Energy: Fusion Breakthroughs and Mini Reactors",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -125,7 +227,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "As energy bills soar, mini nuclear reactors are being hailed as Britain’s clean-power saviour. But while the US sprints ahead, Chris Stokel-Walker asks if Rolls-Royce’s £2bn bet will make electricity cheaper",
       "summary": "Energy bills in Britain have risen sharply, with the price cap increasing by 26% in January, prompting interest in small modular reactors (SMRs) as a potential clean energy solution. The US is seen as moving faster in this space, with California start-up Valar Atomics achieving a critical nuclear reaction at its small reactor in Utah in June. Meanwhile, the UK has designated Wylfa in Anglesey as the site for Rolls-Royce-designed SMRs, though these are not expected to supply electricity to the grid until the mid-2030s.",
-      "topic": "Nuclear Energy: Mini Reactors and Clean Power Debate",
+      "topic": "Nuclear Energy: Fusion Breakthroughs and Mini Reactors",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -142,7 +244,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "The NOAA  said there’s only a 1-in-4 chance that this El Niño will set a record for strength",
       "summary": "A powerful El Niño in 2026 has caused widespread extreme weather globally, including heavy rain in California and droughts in Indonesia and the Amazon. Despite some meteorologists declaring it the strongest on record, NOAA estimates only a 1-in-4 chance it will officially set a record for strength. The phenomenon behaved unusually in November, strengthening in one part of the Pacific while weakening in another, though experts agree it remains formidable and could intensify further.",
-      "topic": "El Niño: Scale, Impacts and Outlook",
+      "topic": "Super El Niño: Intensity, Impacts and Outlook",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -159,7 +261,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "El Niño is causing extreme weather worldwide, including heavy rains in California, but meteorologists are split on whether it is the strongest on record",
       "summary": "Meteorologists are divided over whether the current El Niño is the strongest on record, with NOAA estimating only a 1-in-4 chance it will surpass the 1982-1983 event. The phenomenon intensified significantly in one area of the Pacific in November while weakening in another, and is already causing extreme weather globally, including heavy rains in California. Despite the debate over records, experts agree the event remains powerful and could continue to intensify.",
-      "topic": "El Niño: Scale, Impacts and Outlook",
+      "topic": "Super El Niño: Intensity, Impacts and Outlook",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -176,7 +278,7 @@
       "source_used": "full RSS content + RSS excerpt + page description",
       "raw_summary": "We spoke to Katie White, who&#8217;s minister for energy security and net zero. We began by asking how alarmed she was by the new figures.",
       "summary": "Channel 4 News interviewed Katie White, the Minister for Energy Security and Net Zero, in the context of new climate figures described as alarming. The minister was questioned about the Rosebank oil field but appeared to avoid giving direct answers on the topic. The interview also touched on her reaction to the latest climate data.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -193,7 +295,7 @@
       "source_used": "full article (Jina) + full RSS content + RSS excerpt",
       "raw_summary": "Next year is set to be the hottest on record by a large margin according to new figures. The Met Office says the average global temperature is likely to smash records. And the Copernicus Climate Change Service says November is the first month on record to exceed two degrees above pre-industrial levels.",
       "summary": "2027 is predicted to be the hottest year on record by a large margin, according to new figures from the Met Office, which says average global temperatures are likely to smash existing records. Adding to concerns, the Copernicus Climate Change Service has reported that November is the first month on record to exceed two degrees above pre-industrial levels.",
-      "topic": "2027 Record Heat Forecast and Global Temperature Milestones",
+      "topic": "2027 Record Heat and Global Temperature Milestones",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -210,7 +312,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "Lord Sadiq Khan has been tipped to seek an unprecedented fourth term as Mayor of London.The 56-year-old, who was first elected to City Hall in 2016, is considered No10's preferred option to stand in May 2028 against ex-Foreign Secretary Sir James Cleverly. However, Lord Khan remains a divisive figure in the capital after expanding London's Ultra Low Emission Zone. A source close to the London Mayor told The Guardian: “Sadiq knows this is an exciting time for London.\nTRENDING\n\nStories\nVideos\nYour Say\n\n\n\n\n“He has a very good personal and professional relationship with Andy Burnham and this is the first Government he’s worked with who have shown a genuine commitment to devolution.”The Labour titan, who was one of the bigwigs to voice support for rejoining the European Union, is expected to ca",
       "summary": "Sadiq Khan, 56, is reportedly being tipped to seek an unprecedented fourth term as Mayor of London. The current Mayor, who was first elected to City Hall in 2016, is said to be No. 10's preferred option to stand in the next mayoral election. Labour is understood to view Khan as the only candidate capable of winning London.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -227,7 +329,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "The Met Office has said the average global temperature will be around 1.7C above that recorded between 1850 and 1900",
       "summary": "The Met Office has warned that 2027 could be the hottest year on record by a large margin, with average global temperatures predicted to be around 1.7C above pre-industrial levels recorded between 1850 and 1900. This is linked to the El Niño weather pattern, which paradoxically may drive colder temperatures in Europe by weakening the polar vortex. The Met Office estimates there is a 40 per cent probability of a colder-than-average winter in the UK as a result.",
-      "topic": "2027 Record Heat Forecast and Global Temperature Milestones",
+      "topic": "2027 Record Heat and Global Temperature Milestones",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -244,7 +346,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "A pulse of warm water in the Pacific, along with El Niño and king tides, could produce floods, erosion and storm surgesAnother Kelvin wave is creeping along the North American coast, bringing more dangers to the shores of California as the state braces for increased threats from floods, coastal erosion and storm surges.The massive sub-surface and slow-moving pulse of warm water moving north from the equator is expected to reach California next week. The “coastally trapped Kelvin wave” follows several that have already hammered beachside communities and marine ecosystems this season. But this one could pack an even bigger punch, experts warned, thanks to some unfortunate timing. Continue reading...",
       "summary": "A new Kelvin wave, which is a pulse of warm water moving through the Pacific, could bring further damage to the already battered California coast. The wave has the potential to combine with El Niño conditions and king tides, creating a dangerous mix that could result in floods, erosion, and storm surges.",
-      "topic": "California Coastal Crisis and US Climate Events",
+      "topic": "Super El Niño: Intensity, Impacts and Outlook",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -261,7 +363,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "Extreme heat killed plants and made some farms economically unviable, with total losses of up to £322m according to the ECIUThe UK has suffered its worst harvest since records began, analysis shows, with the summer’s record heat and drought to blame.Four of the five worst harvests on record have taken place since 2020, according to analysis of government figures by the Energy and Climate Intelligence Unit (ECIU). Continue reading...",
       "summary": "The UK has experienced its worst ever harvest following record heat and drought conditions that devastated crops. Extreme heat killed plants and rendered some farms economically unviable, with total losses estimated at up to £322 million according to the Energy and Climate Intelligence Unit (ECIU).",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Rivers, Flooding and Extreme Weather Damage",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -278,7 +380,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "The federal government has clashed with the agency, accusing them of obstructing offshore oil drilling and SpaceX development along the state’s coastThe Trump administration suspended funding from a powerful California coastal regulatory agency on Wednesday, deepening a conflict over what is permissible along the Golden state’s 1,100-mile coastline.For months, the federal government has clashed with the California coastal commission, accusing the agency of exhibiting hostility toward offshore oil drilling and Elon Musk’s aerospace and rocket company SpaceX. Continue reading...",
       "summary": "The Trump administration has suspended federal funding to California's coastal commission following disputes over the agency's handling of offshore oil drilling and SpaceX development along the state's coastline. The federal government has accused the commission of obstructing these projects. The clash highlights tensions between federal priorities and California's coastal regulatory authority.",
-      "topic": "California Coastal Crisis and US Climate Events",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -295,7 +397,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "Donations will fund emergency responses to climate-related disasters and recovery and resilience projectsDonate to the charity appeal hereGuardian readers have raised more than £100,000 in less than a week for the climate emergency appeal, supporting charities around the world that work with poorer communities devastated by severe floods, drought and fires.The 2026 annual charity appeal has partnered with three charities: Care International UK, the Global Greengrants Fund UK and the Gumbi Education Fund. Continue reading...",
       "summary": "Guardian readers have donated over £100,000 to a charity appeal in less than a week. The funds raised will be used to support emergency responses to climate-related disasters, as well as recovery and resilience projects.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -312,7 +414,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
       "summary": "The Met Office is forecasting average global temperatures in 2027 to reach 1.7°C above pre-industrial levels, a jump of 0.15°C above the record set in 2024, which is around 15 times larger than typical incremental increases. Scientists, including Prof Adam Scaife who leads the forecasting team, say they are 'truly shocked' by the scale of the predicted rise, driven by El Niño stacked on top of human-induced climate change. The forecast comes amid growing concern over heat-related health impacts, with hot weather contributing to an estimated 5,258 deaths in England this summer alone.",
-      "topic": "2027 Record Heat Forecast and Global Temperature Milestones",
+      "topic": "2027 Record Heat and Global Temperature Milestones",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -329,7 +431,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "The current El Nino is forecast to peak between December and January",
       "summary": "The Met Office predicts that 2027 is 'virtually certain' to become the world's hottest year on record, with global temperatures expected to reach around 1.7C above pre-industrial levels. This forecast is driven by the current record-breaking El Niño, a natural climate phenomenon originating in the Pacific Ocean, which is expected to peak between December and January and continue at least until March 2027.",
-      "topic": "2027 Record Heat Forecast and Global Temperature Milestones",
+      "topic": "2027 Record Heat and Global Temperature Milestones",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -346,7 +448,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "Millions of households will wait up to ten years before British energy bills match those paid across Europe, the Chancellor has admitted.John Healey conceded that the task of closing the gap with the Continent could stretch across a decade, even as families brace for a sharp increase in the new year.Ofgem's energy price cap will rise by 26 per cent on 1 January. For a typical household paying by direct debit, the new rates work out at £2,166 a year, up from £1,723. That's an increase of £443 on an annual basis, or around £37 a month on average. The new cap will apply until the end of March.John Healey acknowledged that high energy costs were making it harder for families to manage their bills and for businesses to compete. Speaking during a trade visit to India, the Chancellor said his pri",
       "summary": "John Healey has admitted that UK energy bills could take up to ten years to fall to the levels paid across Europe. Millions of households face a prolonged wait before the gap between British and EU energy costs is closed. The concession highlights the ongoing cost of living pressures facing UK consumers.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -363,7 +465,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "The Met Office has warned 2027 is \"virtually certain\" to become the hottest year ever recorded worldwide.Forecasters expect global temperatures next year to sit roughly 1.7C above pre-industrial levels, comfortably surpassing the previous high.Their central projection places 2027 somewhere between 1.58C and 1.82C above the 1850-1900 average.If confirmed, it would set a new annual record by a substantial margin since measurements began in 1850.\nTRENDING\n\nStories\nVideos\nYour Say\n\n\n\n\nThe prediction reflects a combination of a powerful natural climate pattern in the Pacific and the continuing build-up of greenhouse gases in the atmosphere.It also adds to mounting evidence that the planet is edging ever closer to the critical thresholds that governments have pledged to avoid.At the heart of the",
       "summary": "Met Office forecasters have warned that 2027 is 'virtually certain' to become the world's hottest year on record. Professor Adam Scaife attributed this prediction to the significant warmth being added to the atmosphere by the current El Niño weather phenomenon.",
-      "topic": "2027 Record Heat Forecast and Global Temperature Milestones",
+      "topic": "2027 Record Heat and Global Temperature Milestones",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -380,7 +482,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "The Copernicus Climate Change Service's data shows that the average temperature last month was 2.05°C above the 1850-1900 November average.",
       "summary": "November has broken global temperature records by becoming the first month ever recorded to exceed 2°C above the pre-industrial baseline. According to data from the Copernicus Climate Change Service, the average temperature last month was 2.05°C above the 1850-1900 November average.",
-      "topic": "2027 Record Heat Forecast and Global Temperature Milestones",
+      "topic": "2027 Record Heat and Global Temperature Milestones",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -397,7 +499,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
       "summary": "Climate scientists at the Met Office say it is 'virtually certain' that 2027 will be the world's hottest year on record, with global temperatures forecast to reach between 1.58 and 1.82C above pre-industrial levels. This would surpass the current record set in 2024, when temperatures were 1.55C above the 1850-1900 average. The forecast is driven by a combination of the strongest El Niño on record and human-induced climate change from the burning of fossil fuels, with Met Office scientists describing the prediction as 'exceptional' and 'truly shocking'.",
-      "topic": "2027 Record Heat Forecast and Global Temperature Milestones",
+      "topic": "2027 Record Heat and Global Temperature Milestones",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -414,7 +516,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
       "summary": "This year's El Niño is being described as one of the strongest in decades or possibly centuries, with scientists expecting it to peak soon and potentially last until mid-2027. It has already caused significant impacts including fires in Indonesia, drought in Central America, and concerns about global food supplies. While the UN's official position is that climate change does not increase El Niño's frequency or intensity, some scientists are questioning whether global warming may be making these events stronger.",
-      "topic": "El Niño: Scale, Impacts and Outlook",
+      "topic": "Super El Niño: Intensity, Impacts and Outlook",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -431,7 +533,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "Global temperatures expected to average 1.7C above preindustrial levels, with El Niño adding to warming caused by greenhouse gasesNext year is forecast to be the hottest on record, with global temperatures predicted to be 1.7C above preindustrial levels, the UK Met Office has said.Prof Adam Scaife, who leads the team behind the Met Office’s annual global temperature forecast, said 2027 was “virtually certain” to be the hottest year since records began in 1850. Continue reading...",
       "summary": "The Met Office has forecast that 2027 will become the hottest year on record, with global temperatures expected to average 1.7°C above preindustrial levels. The warming is attributed to a combination of greenhouse gas emissions and the El Niño weather phenomenon. The prediction has been described as 'truly alarming' by those responding to the forecast.",
-      "topic": "2027 Record Heat Forecast and Global Temperature Milestones",
+      "topic": "2027 Record Heat and Global Temperature Milestones",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -448,7 +550,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "In a new study, researchers estimate that human-caused climate change made the devastating climate event around six times more likely.",
       "summary": "A new study suggests that human-caused climate change made the recent Super El Niño weather event approximately six times more likely to occur. Researchers have linked global warming to the record-breaking climate event, highlighting the increased probability of such extreme occurrences as a result of climate change.",
-      "topic": "El Niño: Scale, Impacts and Outlook",
+      "topic": "Super El Niño: Intensity, Impacts and Outlook",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -465,7 +567,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "The record-breaking super El Niño will continue to wreak havoc until at least March, a new report has warned.",
       "summary": "A new report has warned that the record-breaking 'super El Niño' will continue to cause widespread disruption until at least March. Scientists have described the severity of the event as so extreme that they are 'running out of superlatives' to characterise it.",
-      "topic": "El Niño: Scale, Impacts and Outlook",
+      "topic": "Super El Niño: Intensity, Impacts and Outlook",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -482,7 +584,7 @@
       "source_used": "RSS excerpt",
       "raw_summary": "Family space and everyday comfort from around £15,000 make the Kia Niro EV our used winner, with the Volkswagen ID.3 highly commended",
       "summary": "The Kia Niro EV has been named the best used electric car at the Independent EV Awards. The vehicle was praised for its family space and everyday comfort, with prices starting from around £15,000. The Volkswagen ID.3 received a highly commended recognition in the same category.",
-      "topic": "Electric Vehicles and Clean Energy Transition",
+      "topic": "Electric Vehicles and Clean Transport",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -499,7 +601,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "Nigel Farage has unveiled Reform UK's \"10 golden EU rules\" as the Brexit supremo took a public swipe at Kemi Badenoch's \"deeply divided\" party. The Tories attracted criticism after many of the party's MPs were absent from the first parliamentary test of Andy Burnham's EU reset bill. On Monday, Shadow Chancellor Andrew Griffith, Shadow Education Secretary Laura Trott and Party Chairman Kevin Hollinrake were just some of Mrs Badenoch's frontbenchers who were seemingly truant.It added to further criticism last month after introducing a mandatory \"Candidates' Covenant\" which saw MPs sign up to core Tory principles, such as scrapping Net Zero targets and staying out of the EU.\nTRENDING\n\nStories\nVideos\nYour Say\n\n\n\n\nBut the Reform leader took aim at the Tories for their \"failure\" regarding the Br",
       "summary": "Nigel Farage has announced Reform's '10 golden rules' which he describes as 'dead simple' commandments that Reform MPs and local councillors must follow. The announcement came as Farage also took aim at the Conservative Party, describing them as 'deeply divided'. The article focuses on the internal rules set out by the Clacton MP for his party's representatives.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -516,7 +618,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "As energy bills soar, mini nuclear reactors are being hailed as Britain’s clean-power saviour. But while the US sprints ahead, Chris Stokel-Walker asks if Rolls-Royce’s £2bn bet will make electricity cheaper?",
       "summary": "As UK energy bills rise sharply following a 26% increase in the energy price cap in January, small modular reactors (SMRs) are being promoted as a potential clean energy solution for Britain. While US start-up Valar Atomics successfully achieved a nuclear chain reaction with its small reactor in Utah in June, the UK's own SMR programme, led by Rolls-Royce, is significantly behind — with the first planned site at Wylfa in Anglesey not expected to supply electricity to the grid until the mid-2030s. The article questions why Britain is lagging behind the US in developing this technology and whether smaller nuclear power stations can genuinely help address high energy bills.",
-      "topic": "Nuclear Energy: Mini Reactors and Clean Power Debate",
+      "topic": "Nuclear Energy: Fusion Breakthroughs and Mini Reactors",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -533,7 +635,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "If emissions reduce at the languid pace they have in the past year, we can kiss goodbye to net zero by 2050 – in fact, we won’t even get there this centuryEvery three months the government releases the quarterly greenhouse gas emissions data. And every three months it gets mostly ignored. This time around, the figures were so dire the government seems to have tried to ignore both this release and their projections for emissions until 2040.Could you imagine the quarterly GDP figures being released without the treasurer giving a press conference or an interview? Impossible. Continue reading...",
       "summary": "Australia's Labor government quietly released dire quarterly greenhouse gas emissions data on 26 November, with Climate Change Minister Chris Bowen offering no press conference, media release, or question time discussion. The figures show emissions are reducing so slowly that Australia is on track to miss its net zero by 2050 target, with the goal potentially unreachable even by the end of the century at the current pace. The low-key release came amid further controversy, including the recent collapse of the COP31 climate summit co-chaired by Australia and the government's approval of an extension to a Hunter Valley coalmine projected to release over 800 million tonnes of CO2 over its lifetime.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -550,7 +652,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "Excited families queued for three hours outside a small Tesla-branded booth at Battersea Power Station over the weekend, but few were there to see the Cybertruck or learn about the Texas-based brand's sustainability efforts.Everyone wanted to meet Optimus.For those who don't know, Tesla Optimus is an autonomous robot that's been built to walk, manipulate objects, and undertake tasks traditionally performed by humans. Tesla has already deployed these robots inside its factories to assemble its electric vehicles. In the clearest sign yet that Tesla is betting on a robotic future, Chief Executive Elon Musk pulled the plug on production of two of its iconic electric cars — the Model S and Model X — to make room for additional production of the Optimus. Microsoft boss warns AI is slipping beyon",
       "summary": "GB News reports on an experience playing rock-paper-scissors against Tesla's humanoid Optimus robot at an event held at Battersea Power Station. Excited families queued for up to three hours outside a small Tesla-branded booth at the venue over the weekend. The attraction drew significant interest, with visitors coming specifically to interact with the Optimus robot rather than to see the Cybertruck or learn about the Texas-based brand.",
-      "topic": "Electric Vehicles and Clean Energy Transition",
+      "topic": "Electric Vehicles and Clean Transport",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -567,7 +669,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "Bacteria associated with sewage discharges continue to be detected at raised levels in the River Thames, even after the completion of a £4.6billion super sewer intended to deliver cleaner water.The Thames Tideway Tunnel was constructed to capture and hold raw sewage from 34 outflows before they empty into the river in central London, and its builder says it has cut discharges by 86 per cent.Yet testing results shared this week reveal that E. coli, bacteria strongly linked to sewage spills, is still being recorded regularly in the water.On one occasion at Hammersmith, in west London, a reading of 46,667 CFU/100ml was logged.\nTRENDING\n\nStories\nVideos\nYour Say\n\n\n\n\nThat figure sits well above the point at which the Environment Agency regards water as too contaminated for people to swim in.Betw",
       "summary": "Bacteria linked to sewage discharges are still being found at elevated levels in the River Thames, despite the completion of a £4.6 billion super sewer project that was intended to improve water quality. The findings suggest that the major infrastructure investment has not fully resolved contamination issues in the river. The story was reported by GB News.",
-      "topic": "River Thames Sewage and Flood Protection Failures",
+      "topic": "UK Rivers, Flooding and Extreme Weather Damage",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -584,7 +686,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "Emissions from burning and producing gas had risen by more than 10% since 2015 and coal use also grew, study findsGlobal carbon emissions from fossil fuel majors were the highest ever recorded last year, new data has shown, with emissions from burning and producing gas rising by more than 10% since 2015 and the use of coal also rising.Gas has been touted as a “transition fuel”, while the world moves away from coal, which has higher emissions. But according to data published on Wednesday by the InfluenceMap thinktank, coal use produced 7% more carbon dioxide in 2025 than in 2015, the year of the Paris climate agreement, where governments pledged to limit global heating to 1.5C above preindustrial levels. Continue reading...",
       "summary": "Global carbon emissions from fossil fuel companies reached a record high of 35 gigatonnes of CO2 in 2025, according to data published by the InfluenceMap thinktank. Emissions from burning and producing gas rose by more than 10% since 2015, while coal use increased by 7% over the same period, producing more than 14 gigatonnes last year. Oil was the only fossil fuel to show a slight decline in emissions, falling by around 1% over the decade since the Paris climate agreement.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -601,7 +703,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
       "summary": "Independent advisors from the Climate Change Committee (CCC) have warned that Scotland's efforts to adapt to climate change are not keeping pace with the growing risks. The report highlights worsening extreme weather events, including wildfires, flooding, heatwaves and droughts, stating that Scotland is 'not prepared for conditions now, let alone in the future.' The annual cost of flood damage is expected to double to £200m by mid-century, heatwaves could reach 38C, and the number of very high wildfire risk days is predicted to rise by more than a third.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -618,7 +720,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "Julia King says Britain must show global leadership, as CCC says Scottish government failing to act quickly enough on extreme weather​A leading member of the UK’s climate advisory body has a “real worry” that ministers could start watering down their climate pledges and cut funding for net zero policies.Julia King, the chair of the Climate Change Committee’s adaptation group, said there was “a concern nationally about potential backsliding”, with ministers softening the UK’s targets for phasing out petrol cars or reducing spending on cutting emissions. Continue reading...",
       "summary": "Julia King, chair of the Climate Change Committee's adaptation group, has expressed concern that UK ministers may weaken climate pledges and cut funding for net zero policies. She stressed that Britain must maintain global leadership in efforts to limit temperature rises, warning that a 4C increase by 2100 would be unacceptable. The CCC also published a report criticising the Scottish government for failing to act quickly enough to protect homes, roads, hospitals and businesses from increasingly extreme weather, urging clearer targets and increased funding for flood prevention and other measures.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -635,7 +737,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate actionNew Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has ruled.The New Zealand government has a legal obligation to reduce emissions and the case - the first litigation of its kind - found that the coalition’s plan to do so was “insufficient.” Continue reading...",
       "summary": "New Zealand's High Court has ruled the government's emissions reduction plan unlawful, finding it too weak and vague to meet legal obligations. Justice David Boldt declared the 2026-2030 plan 'insufficient' and directed climate change minister Simon Watts to reconsider it, stating that 'vague promises of future measures cannot overcome the risk of non-compliance.' The ruling came one day after official figures showed New Zealand is on track to miss its net zero by 2050 target, and followed a lawsuit brought by Lawyers for Climate Action NZ and the Environmental Law Initiative, representing over 300 lawyers.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -652,7 +754,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
       "summary": "High levels of E. coli bacteria are still being detected in the River Thames despite the completion of the £4.6bn Thames Tideway super sewer, which was built to capture raw sewage from 34 overflow points in central London. The 16-mile tunnel, completed in March 2024, claims to have reduced sewage discharges by 86%, but weekly water tests commissioned by Thames Tideway and carried out by the UK Centre for Ecology and Hydrology show persistent spikes in E. coli at three central London sites. Thames Tideway's chief executive acknowledged the spikes but attributed the elevated levels to pollution sources upstream and elsewhere in central London beyond the tunnel's scope.",
-      "topic": "River Thames Sewage and Flood Protection Failures",
+      "topic": "UK Rivers, Flooding and Extreme Weather Damage",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -669,7 +771,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in MontrealMark Carney’s Liberal government has increased its parliamentary majority after a series of byelections in Canada but also lost a previously safe district that progressives said indicated the prime minister’s honeymoon with voters “is over”.The results of the six federal byelections on Monday broadly affirmed the Liberals as Canada’s dominant party, nearly two years after Carney replaced the deeply unpopular Justin Trudeau as prime minister. Continue reading...",
       "summary": "Canadian Prime Minister Mark Carney's Liberal Party experienced mixed results in a recent byelection, gaining two federal districts while suffering a surprise loss in Montreal. The lost seat was attributed to the climate crisis, suggesting voter dissatisfaction on environmental issues in that riding. Overall, Carney strengthened his grip on power through the net gains achieved in the byelections.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -686,7 +788,7 @@
       "source_used": "RSS excerpt",
       "raw_summary": "From flooding to drought, the impacts of a record-breaking ‘super’ El Nino are compounding the multiple crises of hunger and aid cuts that have already derailed lives across Somalia. Liz Cookman reports from Beledweyne",
       "summary": "Somalia is facing a severe humanitarian crisis as the effects of a record-breaking 'super' El Niño compound existing problems of hunger and aid cuts. The extreme weather phenomenon is bringing both flooding and drought to the country, worsening conditions for millions of people already struggling. Reporter Liz Cookman covers the situation from Beledweyne, highlighting how these compounding crises are devastating lives across Somalia.",
-      "topic": "El Niño: Scale, Impacts and Outlook",
+      "topic": "Super El Niño: Intensity, Impacts and Outlook",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -703,7 +805,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "The Welsh government says that by 2040 it wants to have \"substantially expanded renewable energy generation\".",
       "summary": "Wales has dropped its previous renewable energy targets — which aimed for green schemes to meet 100% of the country's electricity needs by 2035 — as part of a new National Energy Strategy. The Plaid Cymru-led Welsh government will instead focus on broader carbon emission reductions, while also ensuring renewable energy projects have community support and bring greater economic benefit to Wales. The new strategy sets a goal of substantially expanding renewable energy generation by 2040, shifting Wales away from simply hosting energy infrastructure towards greater local ownership and investment.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -720,7 +822,7 @@
       "source_used": "RSS excerpt",
       "raw_summary": "Transport for London says fewer electric vehicle drivers than expected are paying the Congestion Charge after a controversial change to discount rules",
       "summary": "Transport for London (TfL) is facing a £181 million budget shortfall, which it attributes to changes made to Congestion Charge discount rules for electric vehicles. Following the controversial policy change, fewer electric vehicle drivers than anticipated are paying the Congestion Charge, resulting in lower-than-expected revenue for the organisation.",
-      "topic": "Electric Vehicles and Clean Energy Transition",
+      "topic": "Electric Vehicles and Clean Transport",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -737,7 +839,7 @@
       "source_used": "RSS excerpt",
       "raw_summary": "You might be in for a surprise during your next trip to the supermarket, as the prices of several popular tubs have skyrocketed.",
       "summary": "The prices of popular Christmas chocolate tubs including Celebrations, Roses, Heroes, and Terry's have doubled since 2021, according to the Daily Mail. Shoppers are likely to notice the significant price increases on their next supermarket visit. Experts are attributing the rising cost of these festive chocolates to climate change.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -754,7 +856,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "Experts say the climate crisis is fueling an unexpectedly strong weather pattern – and there’s little chance of a white ChristmasNew Yorkers and others on the US east coast have in recent days been basking in sunny warm weather, out in T-shirts and shirts, sitting on coffee terraces and slurping ice-cream … in December.El Niño-related weather patterns are causing unseasonably warm weather in New York and the wider east coast. Continue reading...",
       "summary": "El Niño is bringing unusually warm and strange weather to the US east coast, with experts warning that the climate crisis is amplifying the weather pattern's effects. The conditions are strong and unexpected, and they make a white Christmas unlikely for the region.",
-      "topic": "El Niño: Scale, Impacts and Outlook",
+      "topic": "Super El Niño: Intensity, Impacts and Outlook",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -771,7 +873,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "Ditching first past the post, rejoining the EU and confronting the threat of AI are just some of your suggestions for the PMAndy Burnham is expected to unveil his much-anticipated 10-year plan this month. The prime minister has promised it will “lay a path for this country to go forward”.We asked people in the UK to tell us what they want to see in the plan and the issues they would like Burnham to address. About 400 people responded to an online callout, with the topics discussed ranging from the climate crisis to wealth inequality, AI, housing and the relationship with Europe. Continue reading...",
       "summary": "Guardian readers have shared their suggestions for Andy Burnham's 10-year plan, calling for measures such as taxing the wealthy, funding schools, and investing in clean energy. Other proposals from readers include ditching the first past the post voting system, rejoining the EU, and addressing the threat of artificial intelligence. The article compiles a range of public priorities that readers want to see the Prime Minister tackle.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -788,7 +890,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "Plans to water down cuts in one of UK’s top sources of domestic carbon emissions should prompt roar of protestNow that a decision on the Rosebank oilfield has been booted into next year, can we talk about a bigger net zero story that is being lost amid the noise? It has nothing to do with North Sea licences but could, conceivably, lead to the government being sued for climate inaction. If the Labour rebels are angry about Rosebank, you’d think they’d be obsessing over this issue. But, weirdly, it’s getting a fraction of the attention.It was the Climate Change Committee (CCC), no less – the government’s own adviser – that warned three weeks ago that the UK is “likely to miss” its carbon budget if ministers dilute the zero emission vehicle, or ZEV, mandate, which requires 80% of new car sale",
       "summary": "A Guardian opinion piece by Nils Pratley argues that Labour rebels who oppose the Rosebank oil field development should focus their energy on electric vehicles instead. The article suggests that plans to water down cuts in one of the UK's top sources of domestic carbon emissions should prompt strong protest. The piece implies EVs represent a more impactful area for climate action than the Rosebank debate.",
-      "topic": "Electric Vehicles and Clean Energy Transition",
+      "topic": "Electric Vehicles and Clean Transport",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -805,7 +907,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "Study highlights role of mosses and lichens in slowly releasing rainwater, potentially lowering flood peaks by up to 40%  Restoring temperate rainforests in the British uplands could reduce the flood risk for communities downstream, according to a study.Temperate rainforests, which now mainly survive in tiny fragments close to Britain’s west coast, are full of broad-leaved trees on which grow an abundance of epiphytes such as mosses, ferns and lichens. This lush growth intercepts and slowly releases rainwater over time, buffering surrounding landscapes from extremes of flood and drought. Continue reading...",
       "summary": "A study has highlighted the potential flood-mitigation benefits of restoring temperate rainforests in the UK. Mosses and lichens in these forests act like a giant sponge, slowly absorbing and releasing rainwater. The research suggests this could reduce downstream flood peaks by as much as 40%.",
-      "topic": "River Thames Sewage and Flood Protection Failures",
+      "topic": "UK Rivers, Flooding and Extreme Weather Damage",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -822,7 +924,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050The government is failing to protect households from chronic flooding, green groups have said, as a long-term plan to increase England’s climate resilience was published on Tuesday.More than 6m properties in England are at risk from flooding and coastal erosion. This is projected to rise to 8m by 2050 – or one in four properties – as the climate crisis worsens and extreme weather becomes more frequent. Continue reading...",
       "summary": "Green groups have criticised the UK government for failing to adequately protect homes in England from chronic flooding. A new climate-resilience plan has come under fire as projections suggest one in four properties could be vulnerable to flooding or coastal erosion by 2050.",
-      "topic": "River Thames Sewage and Flood Protection Failures",
+      "topic": "UK Rivers, Flooding and Extreme Weather Damage",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -839,7 +941,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "Energy prices are set to rise by 26% from January 2027, but a heating expert has named six free changes you can make in your home now to lower energy costs.",
       "summary": "UK energy bills are set to rise by 26% from January 1, 2027, pushing the typical household's annual energy cost from £1,723 to £2,166, affecting around 20 million households on standard variable tariffs. With the increase falling during the coldest part of the year, heating expert Rob Nezard from UK Radiators has advised households to make six free adjustments to reduce wasted energy use and lower bills without sacrificing warmth. Nezard encouraged people to assess how efficiently their heating systems are running before considering cutting back on heating time altogether.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -856,7 +958,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "I drove from London to Cornwall in an electric car for a stunning break from the city – yes, it really is possible",
       "summary": "A journalist drove a Polestar 4 electric car from London to Cornwall, demonstrating that sustainable EV travel can support a luxury staycation without range anxiety. The article argues that staycations are increasingly popular, partly due to the growing effects of climate change, with UK summers becoming hotter and extreme weather more frequent. The piece highlights that electric cars are making the 'Great British Getaway' more appealing as an alternative to the stress and environmental cost of air travel.",
-      "topic": "Electric Vehicles and Clean Energy Transition",
+      "topic": "Electric Vehicles and Clean Transport",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -873,7 +975,7 @@
       "source_used": "full article (Jina) + full RSS content",
       "raw_summary": "Microsoft is a big player in AI (Picture: Getty/Metro)\n\n\n\nMicrosoft has told Metro that AI is &#8216;worth&#8217; the raft of risks that have made headlines in recent months.\n\nAmong them: AI-powered apocalypses, cyber-attacks, data centres driving climate change and &#8216;slopaganda&#8217;, or synthetic propaganda.\n\nMetro sat down (or rather, stood up in an empty office in London&#8217;s King&#8217;s Cross which will soon be Microsoft&#8217;s new HQ) with Darren Hardman, the computer giant&#8217;s UK and Ireland CEO.\n\nHardman is all too aware of the &#8216;anxieties&#8217; around AI, a tech being turbo-charged by the very companies warning of its dangers.\n\n&#8216;We&#8217;re certainly the leading voice and leading the agenda here,&#8217; he says.\n\n\n\t\n\t\t\t\n\t\tThe US company is moving to a new London location (Picture: Peter Landers)\n\n\n\n\n\t\n\t\t\t\n\t\tCopilot is Microsoft&#8217;s chatbot (Picture: Getty Images)\n\n\n\n&#8216;We don&#8217;t think the pursuit of this AI future is worth it unless it&#8217;s in the service of humanity to support humans where humans are in control.\n\n&#8216;That&#8217;s an incredibly important principle in terms of how we build our platform for AI.&#8217;\n\nAsked about recent fears about AI killing us all &#8211; and whether your grandmother will be safe from Copilot &#8211; Hardman adds: &#8216;Copilot may very much support your granny in getting tasks done.&#8217;\n\n&#8216;We have to keep up with bad actors using AI&#8217;\n\nHardman has insisted that AI played n",
       "summary": "Microsoft's UK and Ireland CEO Darren Hardman has defended the development of AI, saying it is 'worth it' as long as it serves humanity and keeps humans in control. Hardman acknowledged public anxieties around AI, including concerns about cyber-attacks, data centres driving climate change, and synthetic propaganda, with his biggest worry being 'bad actors' such as cyber criminals and hackers using AI for harmful purposes. He also insisted that AI played no role in a recent 36-hour outage that disrupted major Microsoft services including Outlook and Teams, which was caused by a months-old code error.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -890,7 +992,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "Climate change has saved 10,000 lives due to the impact of global warming, a new study has suggested.Research from Danish political scientist Bjorn Lomborg suggests that rising global temperatures have avoided a jump in deaths from extreme cold.Thanks to the overall warmer climes throughout the year, the continent is also experiencing milder winters, the study found.Taking into account there were 17,380 more heat deaths across Europe and there were 27,757 fewer cold deaths, some 10,324 deaths were avoided.\nTRENDING\n\nStories\nVideos\nYour Say\n\n\n\n\nAnalysis assessed heat and cold deaths across 854 European cities, from 135 major hubs in the UK to more than 30 in Romania, every year from 2000 until 2025.In 2025 alone, global warming prevented 27,757 cold deaths, Mr Lomborg's data showed, which w",
       "summary": "A new study suggests that climate change has saved over 10,000 lives by reducing cold-weather deaths due to global warming. In 2025 alone, the warming temperatures are reported to have 'prevented' 27,757 cold-related deaths. The findings, reported by GB News, highlight an unexpected consequence of rising global temperatures.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "2027 Record Heat and Global Temperature Milestones",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -907,7 +1009,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "Documents show greenhouse gas footprint of Gorgon project off Pilbara coast significantly larger than estimated, while also releasing unburned methaneSign up for climate and environment editor Adam Morton’s free Clear Air newsletter hereA giant Chevron fossil fuel plant in Western Australia has burned off excess gas at a level six times higher than initially expected, substantially adding to its large greenhouse gas footprint, figures obtained using freedom of information laws show.The revelation follows a separate investigation by WA regulators that found Chevron’s Gorgon liquefied natural gas (LNG) development off the Pilbara coast had also been releasing large methane plumes to ease pressure building in its struggling carbon capture and storage (CCS) system.Sign up to get climate and en",
       "summary": "Freedom of information documents obtained by the Guardian reveal that Chevron's Gorgon LNG development off Western Australia's Pilbara coast burned off 217,338 tonnes of unused natural gas through flaring in 2024-25, producing the equivalent of 621,371 tonnes of CO2. This is six times higher than the 100,000 tonnes Chevron forecast in 2015, significantly expanding the project's greenhouse gas footprint. The plant has also been separately found by WA regulators to have been releasing large methane plumes to ease pressure in its struggling carbon capture and storage system.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -924,7 +1026,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "Rather than despair, I have been seeking some wisdom from othersNothing makes me feel angrier about those in power driving the climate crisis than extreme heat. During the latest heatwave, I’ve been hot, cranky and also pregnant. The higher body temperatures and dangers of heatwaves during pregnancy are no joke. This summer is likely to be one of the hottest on record, and I can’t stop thinking about what summers in the future will be like for those yet to be born.With no air-con at home, my partner dabs a wet cloth on us in front of a fan as I hear the Albanese government has approved the biggest expansion to a coalmine ever proposed in New South Wales. Smack bang in the middle of a severe heatwave. Just weeks after being lead negotiator at the UN climate talks, which failed to reach an a",
       "summary": "Jess Harwood, a climate advocate who is pregnant, reflects on the ethical conflict of having a child during the climate crisis, particularly while experiencing a severe heatwave. Her concerns are heightened by the Australian Albanese government's approval of the largest coalmine expansion ever proposed in New South Wales, which she describes as a betrayal of future generations. Having lost hope since Labor's 2022 election win, she questions whether bringing a child into a world facing escalating climate challenges is the right decision.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -941,7 +1043,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "MPs are today set to vote on Andy Burnham's Brexit surrender deal for the first time.The Prime Minister last month signed agreements with the EU on food and drink, carbon emissions, and youth mobility during a high-profile summit in Brussels.Ministers will now cast their votes on the European Partnership Bill, which will stop most post-Brexit checks on food and drink and link carbon emissions trading, while the pact signed on youth mobility is to be established using existing powers.Writing on GBNews.com overnight, Mr Burnham urged MPs to back the deal, which he coined the \"cutting costs Bill\", insisting: \"Now is not the time to put party politics and ideology before the national interest.\"\nTRENDING\n\nStories\nVideos\nYour Say\n\n\n\n\nHe added: \"A vote against this bill will be a vote for higher ",
       "summary": "MPs are set to vote on a Brexit 'reset' proposal associated with Andy Burnham, with debate centering on implications for British sovereignty. Nigel Farage has strongly opposed the measure, vowing to 'fight this betrayal inside and outside the chamber.' The vote represents a significant moment in ongoing discussions about the UK's post-Brexit relationship and direction.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -958,7 +1060,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "A Yorkshire father is taking on a mammoth \"David and Goliath\" challenge to stop the construction of what would be Europe's biggest solar farm.The sprawling Whitestone Solar Farm plans to smother 3,731 acres of South Yorkshire's green belt land between Rotherham and Doncaster with solar panels.During the consultation stage, more than 2,750 people sent responses to the Planning Inspectorate - with parish councils, MPs, mayors and councils objecting.The  750MW solar farm, which Mr Miliband had overseen as Energy Secretary, extends from Conisbrough and drives through the heart of 10 other towns and villages.\nTRENDING\n\nStories\nVideos\nYour Say\n\n\n\n\nInstead of allowing the local council to take control over the planning process, the \"nationally significant\" decision now lies with Labour's Net Zero",
       "summary": "A Yorkshire father is leading a 'David and Goliath' campaign to permanently block what is described as Europe's biggest solar farm. Residents have spoken out against the project, claiming it will cause significant damage to local businesses. The development is already reported to be causing 'great heartache' among the local community.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -975,7 +1077,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "Temperatures approach 30C in southern states, while El Niño helps fuel one of the most active Pacific hurricane seasons on recordUnseasonably warm weather across much of the central and eastern US has pushed temperatures to 10-15C above the seasonal norm, bringing a spring-like feel to the start of December.Temperatures have reached the mid- to high- teens celsius farther north in cities such as New York and Chicago, while southern states have experienced summer-like warmth with temperatures approaching 30C (86F). Continue reading...",
       "summary": "Unseasonably warm weather has swept across central and eastern US at the start of December, with temperatures running 10-15°C above seasonal norms — reaching the mid-to-high teens in cities like New York and Chicago, and approaching 30°C in southern states. The warm conditions are driven by Gulf of Mexico air pulled northward by a low-pressure system, which has also triggered powerful thunderstorms across the south and midwest. Meanwhile, a strong El Niño has contributed to one of the most active Pacific hurricane seasons on record, producing 25 named storms including three Category 5 hurricanes, with Hurricane Polo becoming the second most intense Pacific hurricane ever recorded.",
-      "topic": "El Niño: Scale, Impacts and Outlook",
+      "topic": "Super El Niño: Intensity, Impacts and Outlook",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -992,7 +1094,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warnSign up for climate and environment editor Adam Morton’s free Clear Air newsletter hereThe Albanese government has been warned that deep cuts to a home battery subsidy program could mean hundreds of thousands of Australians miss out on the chance to reduce their energy bills.The federal government’s Cheaper Home Batteries program, which has made Australia a global leader in residential energy storage, is one of several areas facing an uncertain future as the federal government plans what the treasurer, Jim Chalmers, has described as “quite substantial” savings in the mid-year budget update on Friday.Sign up to get climate and environment edi",
       "summary": "Renewable energy groups have warned the Albanese government that deep cuts to the Cheaper Home Batteries program could prevent up to 430,000 Australian households from reducing their energy bills. Modelling commissioned by the Smart Energy Council and Solar Citizens found that even a 25% cut to the rebate — adding $900 to the upfront cost of a 20kWh battery — could reduce uptake by around 123,000 homes over the next decade. The program, estimated to cost $7.2 billion over four years, is under threat as the government prepares 'quite substantial' savings in its mid-year budget update.",
-      "topic": "Electric Vehicles and Clean Energy Transition",
+      "topic": "Electric Vehicles and Clean Transport",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -1009,7 +1111,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "Reform UK and the Conservatives could be set for a huge boost with Labour MPs ready to revolt against Andy Burnham's EU \"reset\" deal in Parliament today.Ministers will vote on the Prime Minister's European Partnership Bill this afternoon, which includes deals on food and drink and carbon emissions with the bloc.While Mr Burnham urged MPs to back his pact in an article for GBNews.com overnight, veteran Labour backbenchers appear to have taken a stand against his deal, which had been signed at the UK-EU summit in Brussels last month.Graham Stringer MP, who co-chairs the cross-party campaign No2EU, confirmed he would abstain in this afternoon's vote and said strengthening ties with the bloc was not \"a good use of time\".\"I think he’s got no electoral mandate for it – quite the reverse – and we",
       "summary": "A GB News article reports that Nigel Farage's Reform party stands to gain politically as Labour rebels are preparing to defy Andy Burnham over the UK's EU reset. The article appears to cover internal Labour tensions regarding the government's approach to relations with the European Union. Limited detail is available from the excerpt provided.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -1026,7 +1128,7 @@
       "source_used": "full article (Jina) + RSS excerpt",
       "raw_summary": "Numbers of curlew have declined due to decades of habitat loss and changes in farming practices.",
       "summary": "The Upper Thames Curlew Recovery project has recorded its best year since launching in 2019, with at least 24 young curlews successfully fledging across wet meadows and pastures in the Upper Thames region. This brings the total number of birds fledged since the project began to around 100, with this year's success achieved despite several summer heatwaves and very little rainfall. The initiative, led by Wild Oxfordshire, brings together volunteer fieldworkers, farmers, and conservation groups to protect nests from predators such as foxes and badgers, helping to reverse decades of decline caused by habitat loss and changes in farming practices.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Rivers, Flooding and Extreme Weather Damage",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -1043,7 +1145,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "From Quality Street to Celebrations, Toblerone to Terry’s Chocolate Orange, cocoa price hikes have hit festive confectionery hardThe Christmas tradition of diving into a box of Quality Street or Celebrations costs as much as double what it did only a few years ago, research shows, as tub sizes have shrunk dramatically and manufacturers face soaring costs to keep the festive treats on shelves.In the last five years, the price per 100g for box of Celebrations or Roses has more than doubled, while Quality Street has risen by 73% and Terry’s Chocolate Orange by 139%, according to the Energy and Climate Intelligence Unit. Continue reading...",
       "summary": "The climate crisis has driven cocoa prices to record highs, with costs peaking at nearly $11,000 per tonne in January 2025, causing significant price increases for popular Christmas chocolates. Research by the Energy and Climate Intelligence Unit shows that the price per 100g of Celebrations and Roses has more than doubled in five years, while Terry's Chocolate Orange is up 139% and Quality Street has risen by 73%. Manufacturers have responded not only with price hikes but also 'shrinkflation' and 'skimpflation', with Celebrations boxes shrinking by 23% between 2021 and 2025 and some products substituting or reducing cocoa content.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -1060,7 +1162,7 @@
       "source_used": "RSS excerpt + page description",
       "raw_summary": "The Labour Government is weighing up plans to slap consumers with a new \"latte levy\" to encourage greater use of reusable cups in a fresh Net Zero push.Climate ministers are considering a move to force customers to pay a 25p or more coffee cup \"surcharge\", mirroring carrier bag charges already seen in British supermarkets. Ministers hope the levy would push more consumers to reuse their own cups and for businesses to introduce deposit-return schemes. Under the plans, hot drinks served in plastic and paper cups would be subject to the additional fee. The proposed levy comes amid Government warnings over recyclable materials, which ministers say still contribute to carbon emissions during production and transportation. Moving away from a disposable \"take, make, throw\" model – which experts s",
       "summary": "The Labour government is reportedly introducing a 'latte levy' on takeaway coffees as part of its Net Zero agenda. Shadow Business Secretary Julia Lopez has criticised the plan as 'silly', accusing the Government of using environmental policy as a pretext to extract more money from the public.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
+      "topic": "UK Climate Policy, Targets and Government Preparedness",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -1077,7 +1179,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "Amid a historic El Niño year coupled with king tides, Pacifica races to recover before the next climate-driven stormOn an otherwise postcard-perfect December morning in Pacifica, California, sunshine poked through the haze and sparkled off the soaked streets, revealing miles of destruction.The small city that hugs the Pacific coast, just south of San Francisco, has spent weeks under siege from the sea. Continue reading...",
       "summary": "The coastal city of Pacifica, California, just south of San Francisco, has suffered extensive damage from record-high tides and powerful surf driven by a historic El Niño season and king tides. Enormous waves have flooded beachside homes and businesses, damaged a protective seawall, and partially destroyed the city's pier over the Thanksgiving weekend. Residents are racing to clear debris and repair damage during a brief window of good weather, but more climate-driven storms are expected in the weeks and months ahead.",
-      "topic": "California Coastal Crisis and US Climate Events",
+      "topic": "Super El Niño: Intensity, Impacts and Outlook",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -1094,7 +1196,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposedSign up for climate and environment editor Adam Morton’s free Clear Air newsletter hereMajor Asian economies that rely on fossil fuel imports are electrifying at a faster rate than Australia, leaving Australian households and the national economy vulnerable as markets for coal and gas exports threaten to dry up, according to a new analysis.Nine of Australia’s main fossil fuel customers – China, Japan, South Korea, India, Vietnam, Taiwan, Singapore, Thailand and the Philippines – have increased their reliance on electricity compared with other forms of energy by between 2.5% and 13.9% since 2010 while Australia lagged on 0.7%, the report by WWF-Australia found.",
       "summary": "A new WWF-Australia report finds that nine of Australia's major Asian fossil fuel customers — including China, Japan, South Korea, and India — have increased their reliance on electricity by between 2.5% and 13.9% since 2010, while Australia has increased its own electrification by just 0.7%. The report warns this structural shift towards electricity and domestic energy sources in Asia could leave Australia's economy exposed, given that coal and gas exports are forecast to earn $145 billion this financial year, around 5% of GDP. WWF-Australia says Australia risks being caught out if demand for fossil fuels falls faster than expected and the country has not developed alternative clean export industries.",
-      "topic": "Electric Vehicles and Clean Energy Transition",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -1111,7 +1213,7 @@
       "source_used": "full article (Jina) + full RSS content + RSS excerpt",
       "raw_summary": "Millions of households are being blocked from accessing a Government grant to help install home electric vehicle charging points due to cumbersome council rules. \n\n\n\nCharging an EV at home can be up to 10 times cheaper than using public chargers. Households can claim a £500 voucher to help cover the costs of charger installation, which can cost as much as £3,000, via a Government scheme to help boost EV ownership.\n\n\n\nBut the majority of councils refuse to give permission for cables that run across pavements meaning EV owners are force to use more expensive charging points rather than utilising cheap overnight energy rates. \n\n\n\nA small number of councils have schemes in place that residents can apply to if they want to install on-street charging, but as a result, just 82 households have claimed the voucher despite the Government’s push to switch to EV cars. EV cars are estimated to save a typical household £800 a year.\n\n\n\nOf the 152 highway authorities in England, 17 have cross-pavement parking schemes in place and a further 19 are currently running trials, according to data collected by Hedgevolt, which provides advice on EV charging.\n\n\n\nTwenty authorities say they do not currently allow cross-pavement charging, while 55 say they have a scheme planned or under review and 42 have not published any information. \n\n\n\nEV owners who do not have a driveway must install a permanent channel in the road to run a charging cable from their home to the street without creating a trip hazar",
       "summary": "Millions of households are being blocked from accessing a £500 government grant for home EV charger installation because most councils refuse to allow cables to run across pavements. Of 152 highway authorities in England, only 17 have cross-pavement parking schemes in place, meaning just 82 households have successfully claimed the voucher since it launched in March 2024. This leaves many EV owners without driveways forced to rely on more expensive public charging points, missing out on estimated savings of £800 a year.",
-      "topic": "Electric Vehicles and Clean Energy Transition",
+      "topic": "Electric Vehicles and Clean Transport",
       "low_confidence": false,
       "summary_version": 1
     },
@@ -1128,109 +1230,7 @@
       "source_used": "full article (Jina) + RSS excerpt + page description",
       "raw_summary": "In a tiny village in Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhereAuchtertool is a tiny village in Fife, about four miles from Gordon Brown’s old turf of Kirkcaldy. Its estimated population is 635, and it has its own primary school. Though a recently closed chemical works – which may be turned into a weapons factory – sits a little more than three miles away and the village nudges a clump of industrial-scale batteries near local wind turbines, Auchtertool is surrounded by the kind of rolling fields where people walk their dogs and while away summer evenings. There are nearby woods and copses, along with the small Camilla Loch; sight unseen, you would never know you were half an hour’s drive from",
       "summary": "Residents of Auchtertool, a small village in Fife, Scotland, are protesting plans by Scottish company Intelligent Land Investments (ILI) to build a datacentre the size of 40 football pitches designed to support artificial intelligence. The facility would consume as much electricity annually as 1.6 million typical households, prompting significant fear and anger among locals despite ILI's promises of green energy use, environmental enhancements, 120 jobs, and 1,000 apprenticeships. The grassroots protest group, made up of people with no prior campaigning experience, has plastered the village with 'Say no to Cato datacentre' banners, with the Guardian suggesting this kind of community rebellion will be replicated elsewhere as datacentres continue to multiply.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
-      "low_confidence": false,
-      "summary_version": 1
-    },
-    {
-      "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
-      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
-      "source": "The Guardian",
-      "date": "5 Dec 2026",
-      "pub_date_iso": "2026-12-05T17:00:31+00:00",
-      "raw_rss": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get paymentsPayments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat using regulation, the Guardian has learned.Sources within the Department for Environment, Food &amp; Rural Affairs (Defra) and Natural England said the Treasury had asked for a demonstration of value for money of the sustainable farming incentive (SFI) budget, which ran to £738m in 2025-26. Continue reading...",
-      "raw_content": "",
-      "raw_meta": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments",
-      "jina_text": "The SFI is part of a package of payments that replaced the EU’s common agricultural policy, paying farmers to look after nature, soil and other public goods. Photograph: Geoffrey Swaine/Shutterstock\nView image in fullscreen\nThe SFI is part of a package of payments that replaced the EU’s common agricultural policy, paying farmers to look after nature, soil and other public goods. Photograph: Geoffrey Swaine/Shutterstock\n\n\nFears of rural revolt as farmers paid to protect nature in England could see funding cut\n\n\nExclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments\n\n\n\n\nPayments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat using regulation, the Guardian has learned.\nSources within the Department for Environment, Food & Rural Affairs (Defra) and Natural England said the Treasury had asked for a demonstration of value for money of the sustainable farming incentive (SFI) budget, which ran to £738m in 2025-26.\n\nAndy Burnham is likely to face a rural revolt if plans go ahead to only pay farmers for demonstrating a clear, joined-up plan to protect nature, rather than paying them not to pollute rivers or to scatter bird seed.\nThe SFI is part of a package of payments that replaced the EU’s common agricultural policy and paid land managers for the amount of land in their care, with the aim of paying farmers to look after nature, soil and other public goods rather than simply for farming and owning land.\n\n\nAt the moment, farmers are paid to store animal manure correctly to stop it from spilling into rivers, as polluting waterways with manure is illegal. Defra sources said money could be saved by using regulation rather than financial incentive. They pointed to the recently published farming roadmap, which states: “Government will step back and withdraw support where it is no longer needed. Instead, where appropriate, government will embed established approaches in regulation.”\nAngela Eagle, the environment secretary, is expected to announce these changes to the SFI at the Oxford Farming Conference in January.\nMartin Lines, the chair of the Nature Friendly Farming Network, who sits on a Defra nature taskforce, said he had heard that changes to the scheme were coming. He said: “It’s fair to ask whether we as an industry have delivered what taxpayers have paid for. The Treasury has paid a lot of money over the years on farming stewardship agreements, and nature has not improved.”\nLines said he had heard that the government would be asking farmers to come forward with “ambitious, joined-up plans” for the next round of funding, meaning only farmers with realistic schemes to improve nature would be funded. “There is no point planting a load of bird food seed and not having any habitat for the birds to nest in,” he said.\n\n\nView image in fullscreen\nAngela Eagle, the environment secretary, is expected to make the announcement in",
-      "source_used": "full article (Jina) + RSS excerpt + page description",
-      "raw_summary": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get paymentsPayments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat using regulation, the Guardian has learned.Sources within the Department for Environment, Food &amp; Rural Affairs (Defra) and Natural England said the Treasury had asked for a demonstration of value for money of the sustainable farming incentive (SFI) budget, which ran to £738m in 2025-26. Continue reading...",
-      "summary": "Payments to English farmers for nature restoration under the Sustainable Farming Incentive (SFI) could be cut, with the Treasury demanding proof of value for money for the scheme's £738m budget. Under proposed changes, only farmers with 'ambitious, joined-up plans' to protect nature would receive payments, rather than those paid for basic measures like storing manure correctly or scattering bird seed. Defra sources suggest regulation could replace financial incentives in some areas, though the plans risk triggering a rural revolt.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
-      "low_confidence": false,
-      "summary_version": 1
-    },
-    {
-      "title": "California has already been rocked by El Niño this winter. But the danger is far from over",
-      "url": "https://www.theguardian.com/environment/2026/dec/05/california-el-nino-winter",
-      "source": "The Guardian",
-      "date": "5 Dec 2026",
-      "pub_date_iso": "2026-12-05T16:00:30+00:00",
-      "raw_rss": "Experts warn that recent heavy flooding and severe storms could be just a prelude of what’s to come over the next few months‘The California coastline won’t be the same after this winter’ – Stateside with Kai and CarterThe effects of a historic El Niño are already in full swing in California.Monstrous waves have slammed into beachside homes and record high tides chewed at coastal cliffs, the outcome from exceptionally warm ocean temperatures that have wreaked havoc in recent weeks. Then a powerful storm dumped 10in of rain in parts of southern California this week, causing major flooding and several debris flows. Continue reading...",
-      "raw_content": "",
-      "raw_meta": "Experts warn that recent heavy flooding and severe storms could be just a prelude of what’s to come over the next few months",
-      "jina_text": "A man braves massive waves during a king tide event in Pacifica, California, on 25 November 2026. Photograph: Josh Edelson/AFP/Getty Images\nView image in fullscreen\nA man braves massive waves during a king tide event in Pacifica, California, on 25 November 2026. Photograph: Josh Edelson/AFP/Getty Images\n\n\nCalifornia has already been rocked by El Niño this winter. But the danger is far from over\n\n\nExperts warn that recent heavy flooding and severe storms could be just a prelude of what’s to come over the next few months\n\n\n‘The California coastline won’t be the same after this winter’ – Stateside with Kai and Carter\n\n\n\n\nThe effects of a historic El Niño are already in full swing in California.\nMonstrous waves have slammed into beachside homes and record high tides chewed at coastal cliffs, the outcome from exceptionally warm ocean temperatures that have wreaked havoc in recent weeks. Then a powerful storm dumped 10in of rain in parts of southern California this week, causing major flooding and several debris flows.\n\n\n\n\n\n\n\n\nMonster storm leaves Los Angeles and Ventura assessing damage after flooding\n\nRead more\nBut the worst may still lie ahead. Experts warn that the extreme weather could intensify over the next three months, compounding the destruction from which the state is still working to recover.\nThe climate phenomenon, characterized by warmer than average equatorial sea surface temperatures, has the power to unleash extreme weather around the world – and this year it’s climbing into uncharted territory. The latest outlook, issued in mid-November by the federal forecasters at the National Oceanic and Atmospheric Administration, shows the temperature anomalies rising through early next year, with more than 60% chance of surging past records that go back to 1950.\nIn California, the scale of the impacts has been astounding. The type of impact largely falls in line with what’s expected from El Niño, which causes sea levels to rise, can supercharge severe storms and helps fuel massive surf, according to Dr Patrick Barnard, research director for the UC Santa Cruz Center for Coastal Climate Resilience. But what’s unusual is the timing. The effects are typically “focused on the winter months of December, January and February”, he said, so it’s been remarkable to see how intense the autumn has been.\n\n\nView image in fullscreen\nA flooded roadway in Ventura, California, after a massive rainstorm, on 1 December 2026. Photograph: Amy Katz/Zuma Press Wire/Shutterstock\nThe potentially historic El Niño is expected to strengthen through the northern hemisphere’s winter, and for California that means the risks are far from over.\n\n\nEl Niño winters are associated with very large waves – typically powered by up to 50% more wave energy – which have already caused erosion roughly 70% higher than normal in California, and water levels a foot higher than normal, according to Barnard. Those conditions are already on display across the state and they aren’t expected to di",
-      "source_used": "full article (Jina) + RSS excerpt + page description",
-      "raw_summary": "Experts warn that recent heavy flooding and severe storms could be just a prelude of what’s to come over the next few months‘The California coastline won’t be the same after this winter’ – Stateside with Kai and CarterThe effects of a historic El Niño are already in full swing in California.Monstrous waves have slammed into beachside homes and record high tides chewed at coastal cliffs, the outcome from exceptionally warm ocean temperatures that have wreaked havoc in recent weeks. Then a powerful storm dumped 10in of rain in parts of southern California this week, causing major flooding and several debris flows. Continue reading...",
-      "summary": "California is already experiencing severe impacts from a historic El Niño, including monstrous waves, record high tides, and a powerful storm that dumped 10 inches of rain in parts of southern California, causing major flooding and debris flows. However, experts warn that the worst may still be ahead, with extreme weather potentially intensifying over the next three months. The National Oceanic and Atmospheric Administration's latest outlook shows temperature anomalies continuing to rise, with more than a 60% chance of surpassing records dating back to 1950.",
-      "topic": "California Coastal Crisis and US Climate Events",
-      "low_confidence": false,
-      "summary_version": 1
-    },
-    {
-      "title": "Plastics treaty chair seeks common ground as countries remain divided over plastic production limits",
-      "url": "https://www.independent.co.uk/news/european-union-nairobi-christmas-ceo-united-states-b3097319.html",
-      "source": "The Independent",
-      "date": "5 Dec 2026",
-      "pub_date_iso": "2026-12-05T14:00:06+00:00",
-      "raw_rss": "During four years of negotiations over a landmark treaty to end plastic pollution, countries have clashed over what the agreement should cover, stalling the talks",
-      "raw_content": "",
-      "raw_meta": "During four years of negotiations over a landmark treaty to end plastic pollution, countries have clashed over what the agreement should cover, stalling the talks",
-      "jina_text": "",
-      "source_used": "RSS excerpt",
-      "raw_summary": "During four years of negotiations over a landmark treaty to end plastic pollution, countries have clashed over what the agreement should cover, stalling the talks",
-      "summary": "Negotiations over a landmark treaty to end plastic pollution have been ongoing for four years, with countries remaining divided over key issues. The main point of contention is whether the agreement should include limits on plastic production. The chair of the plastics treaty talks is now attempting to find common ground among the disagreeing parties.",
-      "topic": "UK Climate Policy and Green Pledges Under Pressure",
-      "low_confidence": false,
-      "summary_version": 1
-    },
-    {
-      "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
-      "source": "The Guardian",
-      "date": "5 Dec 2026",
-      "pub_date_iso": "2026-12-05T12:52:49+00:00",
-      "raw_rss": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike  A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the last six months, ministers have been told.Nick Ireland, the leader of Dorset council, said he was concerned that a retaliatory attempt by Moscow to scuttle the ship or a battering from winter storms could cause an oil spill off the Jurassic Coast, England’s only Unesco natural world heritage site. Continue reading...",
-      "raw_content": "",
-      "raw_meta": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike",
-      "jina_text": "There are fears of a Russian strike on MV Smyrtos, which has been anchored off Dorset since June. Photograph: Finnbarr Webster/Getty Images\nView image in fullscreen\nThere are fears of a Russian strike on MV Smyrtos, which has been anchored off Dorset since June. Photograph: Finnbarr Webster/Getty Images\n\n\nFears grow that seized Russian tanker could spill oil on Jurassic Coast \n\n\nExclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike \n\n\n\n\nA fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the last six months, ministers have been told.\nNick Ireland, the leader of Dorset council, said he was concerned that a retaliatory attempt by Moscow to scuttle the ship or a battering from winter storms could cause an oil spill off the Jurassic Coast, England’s only Unesco natural world heritage site.\n\nThe council wrote last month to Heidi Alexander, the transport secretary, over the “prolonged presence of the MV Smyrtos at anchor off the Dorset coast”, a stretch of England’s south coast famed for its abundance of fossils, but officials have yet to receive any reassurance.\nConcerns about potential Russian interference with the vessel have been increased by briefings to the media that suggest the British government expects Moscow to retaliate over the seizure of the Smyrtos, which was part of an operation against what western allies describe as Russia’s “shadow fleet”.\n\n“We don’t want a load of oil on Weymouth Beach or Lulworth Cove, just to put it bluntly,” Ireland told the Guardian. “While it’s still sitting there, it’s still a risk.”\n\n\nSince Russia’s full-scale invasion of Ukraine, it has been operating vessels under an array of flags to evade international sanctions imposed on its oil exports, providing a lifeline for the Kremlin, the Ministry of Defence says.\nThe Smyrtos, which is carrying more than 100,000 tonnes of Russian crude worth £30m, has been anchored outside Portland harbour on Britain’s south coast since it was boarded in an early morning raid in June on the orders of the then British prime minister, Keir Starmer.\nThe vessel was sailing 25 miles (40km) south of the Isle of Wight in the Channel when marines fast-roped on to its deck and arrested the Indian captain, Ajay Pant, who will go on trial later this month charged with breaching UK sanctions on Russia. He denies the allegations.\n\n\nView image in fullscreen\nA Royal Marine descending towards the deck of the tanker, believed to be part of Russia’s shadow fleet, in June. Photograph: LPhot Hutchins/MoD Crown copyright/PA\n\n\nIreland said the government had previously reassured the council that the Smyrtos would sit off the Dorset coast for no longer than six months, but that the Christmas Day deadline now appeared unlikely to be met.\nHe said: “The weather’s getting worse. We know from other ships mooring out there that they do drag their anchors, which d",
-      "source_used": "full article (Jina) + RSS excerpt + page description",
-      "raw_summary": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike  A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the last six months, ministers have been told.Nick Ireland, the leader of Dorset council, said he was concerned that a retaliatory attempt by Moscow to scuttle the ship or a battering from winter storms could cause an oil spill off the Jurassic Coast, England’s only Unesco natural world heritage site. Continue reading...",
-      "summary": "A Russia-linked oil tanker, the MV Smyrtos, seized by Royal Marines and anchored off the Dorset coast for six months, poses a potential threat to England's Jurassic Coast UNESCO natural world heritage site. Dorset council leader Nick Ireland has warned ministers that a retaliatory Russian strike to scuttle the vessel, or damage from winter storms, could cause a major oil spill affecting beaches such as Weymouth and Lulworth Cove. The council wrote to Transport Secretary Heidi Alexander last month raising concerns, but has yet to receive any reassurance from officials.",
-      "topic": "California Coastal Crisis and US Climate Events",
-      "low_confidence": false,
-      "summary_version": 1
-    },
-    {
-      "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
-      "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "5 Dec 2026",
-      "pub_date_iso": "2026-12-05T10:09:33+00:00",
-      "raw_rss": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
-      "raw_content": "",
-      "raw_meta": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
-      "jina_text": "The record-breaking strong El Niño in the Pacific is expected to peak this month or January, but its weather impacts are already being felt around the globe.\nFlooding rains have battered the Pacific coasts of South and North America, while drought and wildfires have gripped parts of Indonesia.\nHowever, Australia - which might have expected hot and dry weather - experienced its wettest El Niño spring on record.\nGlobal average temperatures reached more than 2C above pre-industrial levels during November, according to provisional data.\nIt is the first time a month has reached this threshold, as El Niño's natural warming acts on top of human-induced climate change.\n\n\n\n\n\n\n\n\nRain and flooding in the south-west US\n\n\n\n\nEl Niño occurs in the tropical Pacific as easterly trade winds weaken or reverse and warm water spreads eastwards across the ocean.\nThe heat released from the warm ocean into the atmosphere provides energy that can drive heavy downpours in the south and west of the US.\nA slow-moving winter storm brought parts of California over a month's worth of rain in 24 hours, with widespread flooding that left one person dead and caused extensive disruption to road and air transport. \nThe US National Weather Service said Furnace Creek in Death Valley had its wettest December day on record. Nearly 80% of its average annual rainfall fell during the storm.\nThe storm system extended across hundreds of miles, with heavy rain and flooding also affecting parts of north-western Mexico.\nThe heavy rainfall was delivered by an atmospheric river, a pipeline of moisture ploughing into the west coast, and not directly by El Niño.\nHowever, El Niño does tend to strengthen the jet stream and shift it southwards, increasing the chance of storms like this one affecting California.\n\n\n\n\n\n\nWhat could El Niño mean for winter weather in the US and Canada?\n\n\n\n\n\n13 November\n\n\n\n\nExceptionally high tides which hit the west coast in Thanksgiving week were also enhanced by El Niño through something called a Kelvin wave.\nThis is a large-scale rise in sea level that occurs when sea water pushing eastwards across the Pacific reaches the west coast of the Americas and has nowhere else to go.\nThe resulting pulse of higher sea levels then spreads along the coast.\n\n\n\nFloods and drought in Latin America\n\n\n\n\nEl Niño also tends to bring enhanced showers and thunderstorms to the Pacific coast of South America. Both Ecuador and Peru have experienced significant flooding over the last few months.\nThe World Meteorological Organization reports, external a state of emergency has been declared in hundreds of districts across Peru as well as parts of Ecuador. Flooding has also hit parts of Chile.\n\n\n\n\nImage source, EPA/Shutterstock\nImage caption, \n\nThe city of Piura, Peru, was partially flooded due to heavy rain in November.\n\n\n\n\nConversely, other parts of Central and South America are dealing with drought, including El Salvador, Honduras, Colombia and Panama.\nLarge parts of the Brazilian Amazon are ",
-      "source_used": "full article (Jina) + RSS excerpt",
-      "raw_summary": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
-      "summary": "A record-breaking El Niño is driving severe weather events across the globe, including flooding in California and north-western Mexico, droughts and wildfires in Indonesia, and unexpectedly wet conditions in Australia. In California, an atmospheric river delivered over a month's worth of rain in 24 hours to some areas, with El Niño strengthening and shifting the jet stream southward to increase the likelihood of such storms. Global average temperatures also exceeded 2°C above pre-industrial levels in November for the first time, as El Niño's natural warming combines with human-induced climate change.",
-      "topic": "El Niño: Scale, Impacts and Outlook",
-      "low_confidence": false,
-      "summary_version": 1
-    },
-    {
-      "title": "‘A flood without rain?’: A Nepal survivor on the ’tsunami’ that swept her home and livelihood away",
-      "url": "https://www.theguardian.com/society/2026/dec/05/nepal-survivor-tsunami-lost-home-livelihood",
-      "source": "The Guardian",
-      "date": "5 Dec 2026",
-      "pub_date_iso": "2026-12-05T09:39:53+00:00",
-      "raw_rss": "Care International’s three-year plan to help those who lost everything aims to allow people to become self-sufficient againDonate to the 2026 Guardian Charity Appeal hereDevaki Dahal breaks down and cries as she contemplates her family’s prospects three months after a glacial flash flood devastated their home and farmland in Kashitar, Nepal. The disaster, partly triggered by the climate crisis, killed a relative and neighbours, wrecked her home and ruined the farmland on which she depended for food and income. In its wake, she has been plunged into a life of uncertainty and fear.“I don’t know how I can survive,” the 60-year-old says. “All that we had, all the land, all the property, has been swept away. I don’t know what I will do, where I will live.” Continue reading...",
-      "raw_content": "",
-      "raw_meta": "Care International’s three-year plan to help those who lost everything aims to allow people to become self-sufficient again",
-      "jina_text": "Care International’s three-year plan to help those who lost everything aims to allow people to become self-sufficient again\n\n\nDonate to the 2026 Guardian Charity Appeal here\n\n\n\n\nDevaki Dahal breaks down and cries as she contemplates her family’s prospects three months after a glacial flash flood devastated their home and farmland in Kashitar, Nepal. The disaster, partly triggered by the climate crisis, killed a relative and neighbours, wrecked her home and ruined the farmland on which she depended for food and income. In its wake, she has been plunged into a life of uncertainty and fear.\n“I don’t know how I can survive,” the 60-year-old says. “All that we had, all the land, all the property, has been swept away. I don’t know what I will do, where I will live.”\n\nDahal and her family rely on donations of food, clothes, bedding and kitchen utensils provided by aid agencies such as Care International UK, one of the beneficiaries of the 2026 Guardian charity appeal, which is supporting victims of the climate crisis. \n\n\nView image in fullscreen\nDevaki Dahal and her family are having to rely on donations of food, clothes and bedding provided by aid agencies. Photograph: Care Nepal\nDahal’s horrifying change in fortunes had been unimaginable when she saw three of her four grandchildren off to school on the sunny morning of 26 August and shared a meal of dal bhat (spiced lentil soup and rice) with her sons and daughters-in-law.\nUnbeknown to her, far above her home in the high Himalayas, a 50m-tonne wall of glacial ice had collapsed, destabilised by unusually high temperatures in the previous days and long-term global heating.\nThe 600-metre-wide chunk of ice fell more than 1,000 metres to the valley floor, causing a 5.2-magnitude seismic event and an avalanche of rock, ice and water that would cascade close to 60 miles downstream, swamping everything in its path.\n\n\nView image in fullscreen\nDahal, third from left, with other women who have been affected by the flash flood. Photograph: Care Nepal\nDahal’s eldest son, who worked further up the Trishuli River, was the first in the family to see this tide of destruction. He immediately called his mother with a warning to evacuate, but she thought he was exaggerating and felt safe on the roof of her three-storey home 35 metres from the bank of the river.\n\n\n\n\n\n\n\nThe climate crisis is devastating lives across the world. Help us make a difference\n\nRead more\n“I didn’t believe him. It was a sunny day. How could there be a flood without rain?” she recalls. “But it wasn’t just a flood. It was a huge tsunami like nothing I could ever have imagined.”\nAs she watched from her roof, the torrent of black water, ice and debris smashed away a bridge, tore through a mud barrier, swept across her fields of red kidney beans, wheat, rice and vegetables and bore down on her home. Terrified, she picked up her two-year-old granddaughter and ran as fast as she could to higher ground with the water just metres behind her.\nHer actions sav",
-      "source_used": "full article (Jina) + RSS excerpt + page description",
-      "raw_summary": "Care International’s three-year plan to help those who lost everything aims to allow people to become self-sufficient againDonate to the 2026 Guardian Charity Appeal hereDevaki Dahal breaks down and cries as she contemplates her family’s prospects three months after a glacial flash flood devastated their home and farmland in Kashitar, Nepal. The disaster, partly triggered by the climate crisis, killed a relative and neighbours, wrecked her home and ruined the farmland on which she depended for food and income. In its wake, she has been plunged into a life of uncertainty and fear.“I don’t know how I can survive,” the 60-year-old says. “All that we had, all the land, all the property, has been swept away. I don’t know what I will do, where I will live.” Continue reading...",
-      "summary": "Devaki Dahal, a 60-year-old woman from Kashitar, Nepal, lost her home and farmland when a glacial flash flood struck on 26 August, triggered by the collapse of a 50-million-tonne wall of glacial ice destabilised by unusually high temperatures linked to the climate crisis. The disaster, which caused a 5.2-magnitude seismic event and sent a torrent of rock, ice and water cascading nearly 60 miles downstream, killed a relative and neighbours and left Dahal and her family entirely dependent on aid from organisations such as Care International UK. Care International has a three-year plan to help survivors like Dahal become self-sufficient again, and is one of the beneficiaries of the 2026 Guardian Charity Appeal.",
-      "topic": "El Niño: Scale, Impacts and Outlook",
+      "topic": "Global Carbon Emissions and Fossil Fuel Industry",
       "low_confidence": false,
       "summary_version": 1
     }
